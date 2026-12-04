@@ -1,6 +1,7 @@
 package app.notknownn.patches.batteryguru
 
 import app.morphe.patcher.extensions.InstructionExtensions.addInstructions
+import app.morphe.patcher.extensions.InstructionExtensions.replaceInstruction
 import app.morphe.patcher.patch.patch
 import app.morphe.patcher.patch.resourceXml
 import app.notknownn.patches.batteryguru.Constants.COMPATIBILITY_BATTERY_GURU
@@ -78,5 +79,10 @@ val premiumPatch = patch(
         resourceXml("res/drawable/ic_premium.xml").use { drawable ->
             drawable.elements("path").toList().forEach { it.remove() }
         }
+
+        // No-op the diamond's NavigateToPremiumScreen click. Index 58 is the :pswitch_12 branch
+        // target (the 'new-instance v0, Lo02;'). Replace it in place so the packed-switch label
+        // stays on this instruction and the branch executes the return instead of falling through.
+        DiamondClickFingerprint.method.replaceInstruction(58, "return-object v7")
     }
 }

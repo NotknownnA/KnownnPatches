@@ -46,3 +46,9 @@ object ConsentRequestFingerprint : Fingerprint(
     name = "x",
     parameters = listOf("Landroid/app/Activity;", "Lgm6;"),
 )
+
+object DiamondClickFingerprint : Fingerprint(
+    definingClass = "Lj22;",
+    name = "invoke",
+    parameters = emptyList(),
+)
