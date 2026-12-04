@@ -30,3 +30,9 @@ object PremiumCtorFingerprint : Fingerprint(
     name = "<init>",
     parameters = listOf("Lcu1;", "Lr47;", "Landroid/content/Context;"),
 )
+
+object ConsentRequestFingerprint : Fingerprint(
+    definingClass = "Lgm6;",
+    name = "x",
+    parameters = listOf("Landroid/app/Activity;", "Lgm6;"),
+)

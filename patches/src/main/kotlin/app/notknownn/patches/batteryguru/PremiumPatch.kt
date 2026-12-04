@@ -55,5 +55,13 @@ val premiumPatch = patch(
                 sget-object p3, Ljava/lang/Boolean;->TRUE:Ljava/lang/Boolean;
             """
         )
+
+        // Block the Google UMP consent request so the consent form never loads on first start.
+        ConsentRequestFingerprint.method.addInstructions(
+            0,
+            """
+                return-void
+            """
+        )
     }
 }
