@@ -2,6 +2,7 @@ package app.notknownn.patches.batteryguru
 
 import app.morphe.patcher.extensions.InstructionExtensions.addInstructions
 import app.morphe.patcher.patch.patch
+import app.morphe.patcher.patch.resourceXml
 import app.notknownn.patches.batteryguru.Constants.COMPATIBILITY_BATTERY_GURU
 
 @Suppress("unused")
@@ -63,5 +64,19 @@ val premiumPatch = patch(
                 return-void
             """
         )
+
+        // Make the Premium screen composable emit nothing for every caller.
+        PremiumScreenBodyFingerprint.method.addInstructions(
+            0,
+            """
+                return-void
+            """
+        )
+
+        // Hide the premium diamond glyph by stripping the <path> from the ic_premium vector drawable.
+        // The <vector> wrapper is kept so the resource id still resolves.
+        resourceXml("res/drawable/ic_premium.xml").use { drawable ->
+            drawable.elements("path").toList().forEach { it.remove() }
+        }
     }
 }

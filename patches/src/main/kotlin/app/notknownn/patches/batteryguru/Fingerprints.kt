@@ -25,6 +25,16 @@ object PremiumScreenFingerprint : Fingerprint(
     parameters = listOf("Lv15;", "Ld76;", "Lhc3;", "Lrd3;", "I", "I"),
 )
 
+object PremiumScreenBodyFingerprint : Fingerprint(
+    definingClass = "Lmq9;",
+    name = "j",
+    parameters = listOf(
+        "Lv15;", "Ld76;", "Z", "Lfc3;", "Lhc3;",
+        "Lfc3;", "Lfc3;", "Lfc3;", "Lfc3;", "Lfc3;",
+        "Lvc3;", "Lrd3;", "I", "I", "I",
+    ),
+)
+
 object PremiumCtorFingerprint : Fingerprint(
     definingClass = "Lm26;",
     name = "<init>",
