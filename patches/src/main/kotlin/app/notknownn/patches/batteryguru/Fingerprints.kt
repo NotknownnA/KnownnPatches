@@ -13,3 +13,20 @@ object AdsGateFingerprint : Fingerprint(
     name = "g",
     parameters = listOf("Ljava/lang/String;", "Z"),
 )
+
+object SubscriptionStatusFingerprint : Fingerprint(
+    definingClass = "Lm26;",
+    name = "q",
+)
+
+object PremiumScreenFingerprint : Fingerprint(
+    definingClass = "Lmq9;",
+    name = "n",
+    parameters = listOf("Lv15;", "Ld76;", "Lhc3;", "Lrd3;", "I", "I"),
+)
+
+object PremiumCtorFingerprint : Fingerprint(
+    definingClass = "Lm26;",
+    name = "<init>",
+    parameters = listOf("Lcu1;", "Lr47;", "Landroid/content/Context;"),
+)

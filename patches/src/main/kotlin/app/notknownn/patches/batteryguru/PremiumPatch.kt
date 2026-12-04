@@ -29,5 +29,31 @@ val premiumPatch = patch(
                 const/4 p2, 0x0
             """
         )
+
+        SubscriptionStatusFingerprint.method.addInstructions(
+            0,
+            """
+                iget-object p0, p0, Lm26;->p:La55;
+                return-object p0
+            """
+        )
+
+        // Force the Lg44 screen variant to the premium path by zeroing the isPremium byte.
+        // Index 84 = the 85th instruction of mq9.n, the 'new-instance v3, Lg44;' (smali line 12734).
+        PremiumScreenFingerprint.method.addInstructions(
+            84,
+            """
+                const/4 v9, 0x0
+            """
+        )
+
+        // Seed the premium StateFlow 'p' with TRUE in the constructor so it starts premium.
+        // Index 35 = 'const/4 p3, 0x0' (smali line 197); insert at 36, before the La55 constructor.
+        PremiumCtorFingerprint.method.addInstructions(
+            36,
+            """
+                sget-object p3, Ljava/lang/Boolean;->TRUE:Ljava/lang/Boolean;
+            """
+        )
     }
 }
