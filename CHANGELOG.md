@@ -1,3 +1,9 @@
+## [1.0.2](https://github.com/NotknownnA/KnownnPatches/compare/v1.0.1...v1.0.2) (2026-12-04)
+
+### 🐛 Bug Fixes
+
+* disable premium diamond click ([1c30b10](https://github.com/NotknownnA/KnownnPatches/commit/1c30b1031bf6463a1356197ec0615fe8e7406702))
+
 ## [1.0.1](https://github.com/NotknownnA/KnownnPatches/compare/v1.0.0...v1.0.1) (2026-12-04)
 
 ### 🐛 Bug Fixes
