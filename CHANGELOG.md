@@ -1,3 +1,9 @@
+## [1.0.1](https://github.com/NotknownnA/KnownnPatches/compare/v1.0.0...v1.0.1) (2026-12-04)
+
+### 🐛 Bug Fixes
+
+* block UMP consent prompt ([ae035ec](https://github.com/NotknownnA/KnownnPatches/commit/ae035ecf3613f2f6f28ec698aa1944c7320d7c62))
+
 ## 1.0.0 (2026-12-04)
 
 ### ✨ New Features
