@@ -1,6 +1,6 @@
 # Patches
 
-> Generated from `patches-list.json` — **v1.1.0** (`main`) · **2 patches** across **2 apps** · back to [README](README.md)
+> Generated from `patches-list.json` — **v1.1.1** (`main`) · **6 patches** across **2 apps** · back to [README](README.md)
 
 ---
 
@@ -20,6 +20,10 @@
 
 | Patch | Details |
 |---|---|
-| **Smart Launcher mods** | Unlocks premium, disables telemetry and the signature check, and removes promotions and the first-run privacy gate. |
+| **Disable signature check** | Spoofs the certificate hash and disables the anti-tamper System.exit kill switch. |
+| **Disable telemetry** | Disables analytics and Crashlytics collection. |
+| **Enable premium** | Unlocks premium features. |
+| **Hide promotions** | Removes promotion rows, screens and promo push handling. |
+| **Remove privacy gate** | Removes the first-run privacy/terms gate and enables the continue action. |
 
 ---
