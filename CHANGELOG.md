@@ -2,6 +2,14 @@
 
 ### 🐛 Bug Fixes
 
+* retry Smart Launcher patches release ([0e63dfb](https://github.com/NotknownnA/KnownnPatches/commit/0e63dfb151d1d4b70ab15f6af3754bd0301c6bb0))
+* split Smart Launcher patches and remove crashing Firebase edit ([45df45b](https://github.com/NotknownnA/KnownnPatches/commit/45df45b4cb619cf94160bce6df1bc67252bbdce6))
+* split Smart Launcher patches and remove crashing Firebase edit ([d988196](https://github.com/NotknownnA/KnownnPatches/commit/d98819693a1384a03c5768c8e7e2267395ab4dd4))
+
+## [1.1.1](https://github.com/NotknownnA/KnownnPatches/compare/v1.1.0...v1.1.1) (2026-12-05)
+
+### 🐛 Bug Fixes
+
 * split Smart Launcher patches and remove crashing Firebase edit ([45df45b](https://github.com/NotknownnA/KnownnPatches/commit/45df45b4cb619cf94160bce6df1bc67252bbdce6))
 * split Smart Launcher patches and remove crashing Firebase edit ([d988196](https://github.com/NotknownnA/KnownnPatches/commit/d98819693a1384a03c5768c8e7e2267395ab4dd4))
 
