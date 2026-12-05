@@ -94,13 +94,6 @@ object PromoListFingerprint : Fingerprint(
     name = "a",
 )
 
-// SlFirebaseMessagingService.d(Lcom/google/firebase/messaging/RemoteMessage;)V - handles "promotion" pushes.
-object FirebasePromotionFingerprint : Fingerprint(
-    definingClass = "Lginlemon/flower/core/cloudMessaging/SlFirebaseMessagingService;",
-    name = "d",
-    parameters = listOf("Lcom/google/firebase/messaging/RemoteMessage;"),
-)
-
 // ku8.e()V - builds the preference menu rows, including promo rows.
 object MenuRowsFingerprint : Fingerprint(
     definingClass = "Lku8;",

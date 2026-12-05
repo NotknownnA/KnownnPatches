@@ -5,19 +5,19 @@ import app.morphe.patcher.extensions.InstructionExtensions.replaceInstruction
 import app.morphe.patcher.patch.patch
 import app.notknownn.patches.smartlauncher.Constants.COMPATIBILITY_SMART_LAUNCHER
 
+// ============================================================
+// PREMIUM
+// ============================================================
+
 @Suppress("unused")
-val smartLauncherPatch = patch(
-    name = "Smart Launcher mods",
-    description = "Unlocks premium, disables telemetry and the signature check, and removes promotions and the first-run privacy gate.",
+val smartLauncherPremiumPatch = patch(
+    name = "Enable premium",
+    description = "Unlocks premium features.",
     default = true
 ) {
     compatibleWith(COMPATIBILITY_SMART_LAUNCHER)
 
     execute {
-        // ============================================================
-        // PREMIUM
-        // ============================================================
-
         // o69.b()Z: report the purchasable item as active.
         // Full-body replacement; index 0 is the first instruction in the pristine method.
         PremiumActiveFingerprint.method.addInstructions(
@@ -29,7 +29,6 @@ val smartLauncherPatch = patch(
         )
 
         // bt9.b()Lys9;: always build Lys9(true, true).
-        // Full-body replacement.
         PurchaseStateFingerprint.method.addInstructions(
             0,
             """
@@ -41,7 +40,6 @@ val smartLauncherPatch = patch(
         )
 
         // zs9.invokeSuspend(...): always return a Lys9(true, true).
-        // Full-body replacement.
         PurchaseStateCoroutineFingerprint.method.addInstructions(
             0,
             """
@@ -51,11 +49,22 @@ val smartLauncherPatch = patch(
                 return-object v0
             """
         )
+    }
+}
 
-        // ============================================================
-        // TELEMETRY
-        // ============================================================
+// ============================================================
+// TELEMETRY
+// ============================================================
 
+@Suppress("unused")
+val smartLauncherTelemetryPatch = patch(
+    name = "Disable telemetry",
+    description = "Disables analytics and Crashlytics collection.",
+    default = true
+) {
+    compatibleWith(COMPATIBILITY_SMART_LAUNCHER)
+
+    execute {
         // App.p()Z, index 8: replace the 'move-result-object v2' that consumes the
         // Boolean.valueOf(...) analytics value with a constant Boolean.FALSE.
         AnalyticsFingerprint.method.replaceInstruction(
@@ -68,28 +77,49 @@ val smartLauncherPatch = patch(
             0,
             "const/4 p1, 0x0"
         )
+    }
+}
 
-        // ============================================================
-        // SIGNATURE CHECK
-        // ============================================================
+// ============================================================
+// SIGNATURE CHECK
+// ============================================================
 
-        // mx.invokeSuspend(...): spoof the release certificate SHA-1 with the debug
-        // certificate and neutralize the System.exit kill switch.
-        // Index 1250 = the 'const-string "0C6F28..."' comparison hash.
+@Suppress("unused")
+val smartLauncherSignaturePatch = patch(
+    name = "Disable signature check",
+    description = "Spoofs the certificate hash and disables the anti-tamper System.exit kill switch.",
+    default = true
+) {
+    compatibleWith(COMPATIBILITY_SMART_LAUNCHER)
+
+    execute {
+        // mx.invokeSuspend(...), index 1250: spoof the release certificate SHA-1 with the
+        // debug certificate.
         SignatureCheckFingerprint.method.replaceInstruction(
             1250,
             "const-string v8, \"D7808AC25486C952278A089D2104C648C7FEC3DB\""
         )
-        // Index 1262 = the 'invoke-static {v5}, Ljava/lang/System;->exit(I)V' call.
+        // mx.invokeSuspend(...), index 1262: neutralize System.exit(I)V.
         SignatureCheckFingerprint.method.replaceInstruction(
             1262,
             "nop"
         )
+    }
+}
 
-        // ============================================================
-        // PROMOTIONS
-        // ============================================================
+// ============================================================
+// PROMOTIONS
+// ============================================================
 
+@Suppress("unused")
+val smartLauncherPromotionsPatch = patch(
+    name = "Hide promotions",
+    description = "Removes promotion rows, screens and promo push handling.",
+    default = true
+) {
+    compatibleWith(COMPATIBILITY_SMART_LAUNCHER)
+
+    execute {
         // PrefMenuActivity.o()V, index 24: force the Lur9;->w promo flag to false.
         PrefMenuPromoFingerprint.method.replaceInstruction(
             24,
@@ -133,22 +163,26 @@ val smartLauncherPatch = patch(
             "const/4 v0, 0x0"
         )
 
-        // SlFirebaseMessagingService.d(...), index 23: skip the "promotion" push branch.
-        // The original instruction is 'if-eqz v3, :cond_0'; :cond_0 exists in the method.
-        FirebasePromotionFingerprint.method.replaceInstruction(
-            23,
-            "goto :cond_0"
-        )
-
         // ku8.e()V: drop the two promo rows from the preferences menu.
         // Index 194 = the premium-features row add; index 243 = the review row add.
         MenuRowsFingerprint.method.replaceInstruction(194, "nop")
         MenuRowsFingerprint.method.replaceInstruction(243, "nop")
+    }
+}
 
-        // ============================================================
-        // PRIVACY / TERMS
-        // ============================================================
+// ============================================================
+// PRIVACY / TERMS
+// ============================================================
 
+@Suppress("unused")
+val smartLauncherPrivacyPatch = patch(
+    name = "Remove privacy gate",
+    description = "Removes the first-run privacy/terms gate and enables the continue action.",
+    default = true
+) {
+    compatibleWith(COMPATIBILITY_SMART_LAUNCHER)
+
+    execute {
         // ql2.<init>()V, index 3: seed the P12 state with termsAcceptance = true,
         // i.e. Lpl2;<init>(true, true, true, true).
         Pl2InitFingerprint.method.replaceInstruction(
