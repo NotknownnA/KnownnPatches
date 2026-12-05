@@ -1,6 +1,6 @@
 # Patches
 
-> Generated from `patches-list.json` — **v1.0.2** (`main`) · **1 patch** across **1 app** · back to [README](README.md)
+> Generated from `patches-list.json` — **v1.1.0** (`main`) · **2 patches** across **2 apps** · back to [README](README.md)
 
 ---
 
@@ -11,5 +11,15 @@
 | Patch | Details |
 |---|---|
 | **Enable premium** | Unlocks premium features and disables ads. |
+
+---
+
+## Smart Launcher (ginlemon.flowerfree)
+
+**Supported versions:** `6.6 build 030`
+
+| Patch | Details |
+|---|---|
+| **Smart Launcher mods** | Unlocks premium, disables telemetry and the signature check, and removes promotions and the first-run privacy gate. |
 
 ---

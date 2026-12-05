@@ -1,3 +1,9 @@
+## [1.1.0](https://github.com/NotknownnA/KnownnPatches/compare/v1.0.2...v1.1.0) (2026-12-05)
+
+### ✨ New Features
+
+* add Smart Launcher patch ([65afa73](https://github.com/NotknownnA/KnownnPatches/commit/65afa738e0d42c83bf0aae9031fc8569adee7e66))
+
 ## [1.0.2](https://github.com/NotknownnA/KnownnPatches/compare/v1.0.1...v1.0.2) (2026-12-04)
 
 ### 🐛 Bug Fixes
