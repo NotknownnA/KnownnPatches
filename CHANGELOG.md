@@ -1,3 +1,9 @@
+## [1.2.0](https://github.com/NotknownnA/KnownnPatches/compare/v1.1.1...v1.2.0) (2026-12-06)
+
+### ✨ New Features
+
+* add Fing patches ([75d2494](https://github.com/NotknownnA/KnownnPatches/commit/75d24943c9a9880a0cbdbecf99f615f4c54fda40))
+
 ## [1.1.1](https://github.com/NotknownnA/KnownnPatches/compare/v1.1.0...v1.1.1) (2026-12-05)
 
 ### 🐛 Bug Fixes
