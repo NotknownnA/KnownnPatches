@@ -1,3 +1,9 @@
+## [1.2.2](https://github.com/NotknownnA/KnownnPatches/compare/v1.2.1...v1.2.2) (2026-12-06)
+
+### 🐛 Bug Fixes
+
+* **fing:** document why the user-profiler early return is safe ([31cce33](https://github.com/NotknownnA/KnownnPatches/commit/31cce339e704f5fdacbe9d66ba1c21424ded8702))
+
 ## [1.2.1](https://github.com/NotknownnA/KnownnPatches/compare/v1.2.0...v1.2.1) (2026-12-06)
 
 ### 🐛 Bug Fixes
