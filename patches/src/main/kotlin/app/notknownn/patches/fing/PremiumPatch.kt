@@ -32,8 +32,8 @@ val fingPremiumPatch = patch(
             """
         )
 
-        // jk/a.g(II)J - scan-credit/limit value. 0x8ac (2220) instead of Long.MAX_VALUE because
-        // the timeline max_days consumer does long-to-int, which would truncate MAX to ~1 day.
+        // jk/a.g(II)J - scan-credit/limit value. Returns 0x8ac (2220) rather than Long.MAX_VALUE:
+        // the timeline max_days consumer does long-to-int, which would truncate MAX to about a day.
         ScanCreditLimitFingerprint.method.addInstructions(
             0,
             """
