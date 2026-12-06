@@ -1,6 +1,6 @@
 # Patches
 
-> Generated from `patches-list.json` — **v1.1.1** (`main`) · **6 patches** across **2 apps** · back to [README](README.md)
+> Generated from `patches-list.json` — **v1.2.0-dev.1** (`dev`) · **8 patches** across **3 apps** · back to [README](README.md)
 
 ---
 
@@ -11,6 +11,17 @@
 | Patch | Details |
 |---|---|
 | **Enable premium** | Unlocks premium features and disables ads. |
+
+---
+
+## Fing (com.overlook.android.fing)
+
+**Supported versions:** `12.13.6`
+
+| Patch | Details |
+|---|---|
+| **Disable telemetry** | Disables analytics, Crashlytics collection and user profiling. |
+| **Enable premium** | Unlocks premium tools and removes the scan limit. |
 
 ---
 
