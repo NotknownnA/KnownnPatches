@@ -1,3 +1,9 @@
+## [1.2.1](https://github.com/NotknownnA/KnownnPatches/compare/v1.2.0...v1.2.1) (2026-12-06)
+
+### 🐛 Bug Fixes
+
+* **fing:** clarify scan-credit sentinel comment in premium patch ([78de79f](https://github.com/NotknownnA/KnownnPatches/commit/78de79f60fbba5d9737a7e16034d9108e57b1415))
+
 ## [1.2.0](https://github.com/NotknownnA/KnownnPatches/compare/v1.1.1...v1.2.0) (2026-12-06)
 
 ### ✨ New Features
