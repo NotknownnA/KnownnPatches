@@ -42,7 +42,8 @@ val fingTelemetryPatch = patch(
             zeroInstruction
         )
 
-        // ll/c.a(Z)V - never submit the "fing:user-profiler" payload.
+        // ll/c.a(Z)V - never submit the "fing:user-profiler" payload. Returning early here is safe
+        // because the method only builds and dispatches the profiling event.
         UserProfilerFingerprint.method.addInstructions(
             0,
             "return-void"
