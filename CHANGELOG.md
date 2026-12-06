@@ -1,4 +1,4 @@
-## [1.2.0-dev.1](https://github.com/NotknownnA/KnownnPatches/compare/v1.1.1...v1.2.0-dev.1) (2026-12-06)
+## [1.2.0](https://github.com/NotknownnA/KnownnPatches/compare/v1.1.1...v1.2.0) (2026-12-06)
 
 ### ✨ New Features
 
