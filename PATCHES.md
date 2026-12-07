@@ -1,6 +1,6 @@
 # Patches
 
-> Generated from `patches-list.json` — **v1.3.0-dev.1** (`dev`) · **12 patches** across **4 apps** · back to [README](README.md)
+> Generated from `patches-list.json` — **v1.3.0-dev.2** (`dev`) · **12 patches** across **4 apps** · back to [README](README.md)
 
 ---
 
@@ -46,8 +46,8 @@
 | Patch | Details |
 |---|---|
 | **Bypass native signature check** | Disables the anti-tamper gate inside libisvideoengine.so that kills the app when the APK is re-signed. |
+| **Disable ad consent prompt** | Skips the Google UMP consent wall: reports consent as already obtained and makes the form unavailable. |
 | **Disable telemetry** | Disables in-app analytics and Crashlytics collection. Remote Config, FCM, Installations and App Check keep working. |
-| **Enable pro** | Unlocks Pro features and removes ads and the export watermark on this device. The purchase state sent to the server is unchanged. |
-| **Hide unsupported AI tools** | Removes the Enhance and AI Trim entries, which need the cloud AI backend and cannot run on a patched install. |
+| **Enable pro** | Unlocks pro features, removes ads and the export watermark, and hides the Enhance and AI Trim entries that cannot work without the cloud backend. |
 
 ---

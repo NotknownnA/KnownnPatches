@@ -1,3 +1,9 @@
+## [1.3.0-dev.2](https://github.com/NotknownnA/KnownnPatches/compare/v1.3.0-dev.1...v1.3.0-dev.2) (2026-12-07)
+
+### ✨ New Features
+
+* **youcut:** merge AI tool hiding into pro patch and add consent patch ([3c68644](https://github.com/NotknownnA/KnownnPatches/commit/3c686444c164edec3e228c336377072c443d911a))
+
 ## [1.3.0-dev.1](https://github.com/NotknownnA/KnownnPatches/compare/v1.2.2...v1.3.0-dev.1) (2026-12-07)
 
 ### ✨ New Features
