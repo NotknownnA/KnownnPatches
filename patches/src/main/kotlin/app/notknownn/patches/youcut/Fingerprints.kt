@@ -120,7 +120,7 @@ object AppTrackContentFingerprint : Fingerprint(
 )
 
 // ============================================================
-// PATCH C - Hide unsupported AI tools
+// Enable pro - hidden cloud-only AI tool entries (merged into PATCH A)
 // ============================================================
 
 // VideoToolsMenuLayout.<init>(Context, AttributeSet)V - builds the editor primary tool strip.
@@ -149,5 +149,29 @@ object PipToolsMenuListFingerprint : Fingerprint(
     definingClass = "LC9/h;",
     name = "getMenuList",
     returnType = "Ljava/util/List;",
+    parameters = emptyList(),
+)
+
+// ============================================================
+// PATCH D - Disable ad consent prompt
+// ============================================================
+
+// com.google.android.gms.internal.consent_sdk.zzj.getConsentStatus()I - the Google UMP consent
+// status accessor. The class is a bundled, precompiled Google library class
+// (`.source "com.google.android.ump:user-messaging-platform@@4.0.0"`), so its real class/method
+// names survive R8 on the app and are a stable anchor.
+object ConsentStatusFingerprint : Fingerprint(
+    definingClass = "Lcom/google/android/gms/internal/consent_sdk/zzj;",
+    name = "getConsentStatus",
+    returnType = "I",
+    parameters = emptyList(),
+)
+
+// com.google.android.gms.internal.consent_sdk.zzj.isConsentFormAvailable()Z - gates the consent
+// form download. Same intact library class as above.
+object ConsentFormAvailableFingerprint : Fingerprint(
+    definingClass = "Lcom/google/android/gms/internal/consent_sdk/zzj;",
+    name = "isConsentFormAvailable",
+    returnType = "Z",
     parameters = emptyList(),
 )
