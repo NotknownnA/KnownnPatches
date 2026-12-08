@@ -19,8 +19,7 @@ import app.notknownn.patches.oktransport.Constants.COMPATIBILITY_OKTRANSPORT
 @Suppress("unused")
 val oktBackupPatch = patch(
     name = "KnownnPatches backup",
-    description = "Adds a KnownnPatches section to settings to export and import favourites and " +
-        "recents as a JSON file.",
+    description = "Adds a KnownnPatches section to back up and restore favourites and recents.",
     default = true
 ) {
     compatibleWith(COMPATIBILITY_OKTRANSPORT)
