@@ -1,6 +1,6 @@
 # Patches
 
-> Generated from `patches-list.json` — **v1.3.0** (`main`) · **12 patches** across **4 apps** · back to [README](README.md)
+> Generated from `patches-list.json` — **v1.4.0-dev.1** (`dev`) · **15 patches** across **5 apps** · back to [README](README.md)
 
 ---
 
@@ -22,6 +22,18 @@
 |---|---|
 | **Disable telemetry** | Disables analytics, Crashlytics collection and user profiling. |
 | **Enable premium** | Unlocks premium tools and removes the scan limit. |
+
+---
+
+## Madrid Transit Planner & Times (com.oktransportemadrid)
+
+**Supported versions:** `1.51`
+
+| Patch | Details |
+|---|---|
+| **Disable ad consent** | Skips the Google UMP consent wall: reports consent as not required (canRequestAds=true, privacy options NOT_REQUIRED) so the app goes straight to the web UI. The separate web Funding Choices CMP is not affected. |
+| **Disable ads** | Blocks banner, interstitial and app-open ad requests and rendering. Premium is server-verified in Firestore and is not touched; it only removes ads. The app's web layer may still show its own promos. |
+| **Reduce telemetry** | Stops the ad SDK's native telemetry upload (GMA / DataTransport CCT POST) and nulls the install-referrer payload. Analytics running inside the remote web page (PostHog, GA4, Sentry) are out of scope and cannot be stopped from DEX. |
 
 ---
 

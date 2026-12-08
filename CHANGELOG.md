@@ -1,3 +1,9 @@
+## [1.4.0-dev.1](https://github.com/NotknownnA/KnownnPatches/compare/v1.3.0...v1.4.0-dev.1) (2026-12-08)
+
+### ✨ New Features
+
+* add Madrid Transit Planner patches ([5021a8e](https://github.com/NotknownnA/KnownnPatches/commit/5021a8ef36ebb13454cc8cdbb744dc74226cc6a3))
+
 ## [1.3.0](https://github.com/NotknownnA/KnownnPatches/compare/v1.2.2...v1.3.0) (2026-12-07)
 
 ### ✨ New Features
