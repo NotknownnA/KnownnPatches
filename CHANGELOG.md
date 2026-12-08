@@ -1,3 +1,9 @@
+## [1.5.0-dev.1](https://github.com/NotknownnA/KnownnPatches/compare/v1.4.0...v1.5.0-dev.1) (2026-12-08)
+
+### ✨ New Features
+
+* **oktransport:** add KnownnPatches backup patch ([a6b214f](https://github.com/NotknownnA/KnownnPatches/commit/a6b214fb413720c7997e6668d2e259a5b93396ef))
+
 ## [1.4.0](https://github.com/NotknownnA/KnownnPatches/compare/v1.3.0...v1.4.0) (2026-12-08)
 
 ### ✨ New Features

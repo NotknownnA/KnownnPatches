@@ -1,6 +1,6 @@
 # Patches
 
-> Generated from `patches-list.json` — **v1.4.0** (`main`) · **15 patches** across **5 apps** · back to [README](README.md)
+> Generated from `patches-list.json` — **v1.5.0-dev.1** (`dev`) · **16 patches** across **5 apps** · back to [README](README.md)
 
 ---
 
@@ -33,6 +33,7 @@
 |---|---|
 | **Disable ad consent** | Skips the Google UMP consent wall: reports consent as not required (canRequestAds=true, privacy options NOT_REQUIRED) so the app goes straight to the web UI. The separate web Funding Choices CMP is not affected. |
 | **Disable ads** | Blocks banner, interstitial and app-open ad requests and rendering. Premium is server-verified in Firestore and is not touched; it only removes ads. The app's web layer may still show its own promos. |
+| **KnownnPatches backup** | Adds a KnownnPatches section to settings to export and import favourites and recents as a JSON file. |
 | **Reduce telemetry** | Stops the ad SDK's native telemetry upload (GMA / DataTransport CCT POST) and nulls the install-referrer payload. Analytics running inside the remote web page (PostHog, GA4, Sentry) are out of scope and cannot be stopped from DEX. |
 
 ---
