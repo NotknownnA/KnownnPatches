@@ -1,3 +1,16 @@
+## [1.5.0](https://github.com/NotknownnA/KnownnPatches/compare/v1.4.0...v1.5.0) (2026-12-08)
+
+### ✨ New Features
+
+* **oktransport:** add KnownnPatches backup patch ([a6b214f](https://github.com/NotknownnA/KnownnPatches/commit/a6b214fb413720c7997e6668d2e259a5b93396ef))
+* release Madrid Transit backup and patch description polish ([f094868](https://github.com/NotknownnA/KnownnPatches/commit/f09486815df7f788bfdc874692aa5b79965e17ad))
+
+### 🐛 Bug Fixes
+
+* **oktransport:** back up all app data, not just whitelisted keys ([c55095a](https://github.com/NotknownnA/KnownnPatches/commit/c55095a5575cd5d11048ceb687fb83d209076d00))
+* **oktransport:** make the backup section native-looking and language-aware ([630ee91](https://github.com/NotknownnA/KnownnPatches/commit/630ee91fc4f4fe25748c77848db58c6dbf28c670))
+* **patches:** simplify YouCut and OK Transport patch descriptions ([0b7193f](https://github.com/NotknownnA/KnownnPatches/commit/0b7193fe488569697e454bd80c91b9da0f39edab))
+
 ## [1.5.0-dev.4](https://github.com/NotknownnA/KnownnPatches/compare/v1.5.0-dev.3...v1.5.0-dev.4) (2026-12-08)
 
 ### 🐛 Bug Fixes
