@@ -8,9 +8,7 @@ import app.notknownn.patches.oktransport.Constants.COMPATIBILITY_OKTRANSPORT
 @Suppress("unused")
 val oktTelemetryPatch = patch(
     name = "Reduce telemetry",
-    description = "Stops the ad SDK's native telemetry upload (GMA / DataTransport CCT POST) " +
-        "and nulls the install-referrer payload. Analytics running inside the remote web page " +
-        "(PostHog, GA4, Sentry) are out of scope and cannot be stopped from DEX.",
+    description = "Reduces analytics and crash reporting.",
     default = true
 ) {
     compatibleWith(COMPATIBILITY_OKTRANSPORT)

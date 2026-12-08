@@ -17,13 +17,13 @@ Click the button below, or manually add this repo url to Morphe Manager: https:/
 ## 🩹 Patches list
 
 <!-- PATCHES_START -->
-> **[v1.4.0](https://github.com/NotknownnA/KnownnPatches/releases/tag/v1.4.0)**&nbsp;&nbsp;&middot;&nbsp;&nbsp;`main`&nbsp;&nbsp;&middot;&nbsp;&nbsp;**15 patches** across **5 apps**&nbsp;&nbsp;&middot;&nbsp;&nbsp;[Full details](PATCHES.md)
+> **[v1.5.0-dev.4](https://github.com/NotknownnA/KnownnPatches/releases/tag/v1.5.0-dev.4)**&nbsp;&nbsp;&middot;&nbsp;&nbsp;`dev`&nbsp;&nbsp;&middot;&nbsp;&nbsp;**16 patches** across **5 apps**&nbsp;&nbsp;&middot;&nbsp;&nbsp;[Full details](PATCHES.md)
 
 | # | App | Patches | Version | Package |
 |---|---|---|---|---|
 | 1 | [**Battery Guru**](PATCHES.md#battery-guru-compaget96batteryguru) | 1 | `2.5.1.2` | [`com.paget96.batteryguru`](https://play.google.com/store/apps/details?id=com.paget96.batteryguru) |
 | 2 | [**Fing**](PATCHES.md#fing-comoverlookandroidfing) | 2 | `12.13.6` | [`com.overlook.android.fing`](https://play.google.com/store/apps/details?id=com.overlook.android.fing) |
-| 3 | [**Madrid Transit Planner &amp; Times**](PATCHES.md#madrid-transit-planner--times-comoktransportemadrid) | 3 | `1.51` | [`com.oktransportemadrid`](https://play.google.com/store/apps/details?id=com.oktransportemadrid) |
+| 3 | [**Madrid Transit Planner &amp; Times**](PATCHES.md#madrid-transit-planner--times-comoktransportemadrid) | 4 | `1.51` | [`com.oktransportemadrid`](https://play.google.com/store/apps/details?id=com.oktransportemadrid) |
 | 4 | [**Smart Launcher**](PATCHES.md#smart-launcher-ginlemonflowerfree) | 5 | `6.6 build 030` | [`ginlemon.flowerfree`](https://play.google.com/store/apps/details?id=ginlemon.flowerfree) |
 | 5 | [**YouCut**](PATCHES.md#youcut-comcamerasideastrimmer) | 4 | `1.730.1226` | [`com.camerasideas.trimmer`](https://play.google.com/store/apps/details?id=com.camerasideas.trimmer) |
 <!-- PATCHES_END -->

@@ -7,9 +7,7 @@ import app.notknownn.patches.oktransport.Constants.COMPATIBILITY_OKTRANSPORT
 @Suppress("unused")
 val oktConsentPatch = patch(
     name = "Disable ad consent",
-    description = "Skips the Google UMP consent wall: reports consent as not required " +
-        "(canRequestAds=true, privacy options NOT_REQUIRED) so the app goes straight to the " +
-        "web UI. The separate web Funding Choices CMP is not affected.",
+    description = "Skips the ad consent prompt.",
     default = true
 ) {
     compatibleWith(COMPATIBILITY_OKTRANSPORT)

@@ -8,9 +8,7 @@ import app.notknownn.patches.oktransport.Constants.COMPATIBILITY_OKTRANSPORT
 @Suppress("unused")
 val oktAdsPatch = patch(
     name = "Disable ads",
-    description = "Blocks banner, interstitial and app-open ad requests and rendering. " +
-        "Premium is server-verified in Firestore and is not touched; it only removes ads. " +
-        "The app's web layer may still show its own promos.",
+    description = "Removes ads.",
     default = true
 ) {
     compatibleWith(COMPATIBILITY_OKTRANSPORT)

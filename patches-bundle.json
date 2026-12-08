@@ -1,7 +1,7 @@
 {
-  "created_at": "2026-12-08T12:06:43",
-  "description": "## [1.4.0](https://github.com/NotknownnA/KnownnPatches/compare/v1.3.0...v1.4.0) (2026-12-08)\n\n### ✨ New Features\n\n* add Madrid Transit Planner patches ([5021a8e](https://github.com/NotknownnA/KnownnPatches/commit/5021a8ef36ebb13454cc8cdbb744dc74226cc6a3))\n* release Madrid Transit Planner patches ([79ea840](https://github.com/NotknownnA/KnownnPatches/commit/79ea8400fac07ad1577beceae70da111d1c1097a))",
-  "download_url": "https://github.com/NotknownnA/KnownnPatches/releases/download/v1.4.0/patches-1.4.0.mpp",
+  "created_at": "2026-12-08T16:29:10",
+  "description": "## [1.5.0-dev.4](https://github.com/NotknownnA/KnownnPatches/compare/v1.5.0-dev.3...v1.5.0-dev.4) (2026-12-08)\n\n### 🐛 Bug Fixes\n\n* **oktransport:** back up all app data, not just whitelisted keys ([c55095a](https://github.com/NotknownnA/KnownnPatches/commit/c55095a5575cd5d11048ceb687fb83d209076d00))",
+  "download_url": "https://github.com/NotknownnA/KnownnPatches/releases/download/v1.5.0-dev.4/patches-1.5.0-dev.4.mpp",
   "signature_download_url": "",
-  "version": "1.4.0"
+  "version": "1.5.0-dev.4"
 }
