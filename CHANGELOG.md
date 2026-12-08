@@ -1,3 +1,9 @@
+## [1.5.0-dev.2](https://github.com/NotknownnA/KnownnPatches/compare/v1.5.0-dev.1...v1.5.0-dev.2) (2026-12-08)
+
+### 🐛 Bug Fixes
+
+* **oktransport:** make the backup section native-looking and language-aware ([630ee91](https://github.com/NotknownnA/KnownnPatches/commit/630ee91fc4f4fe25748c77848db58c6dbf28c670))
+
 ## [1.5.0-dev.1](https://github.com/NotknownnA/KnownnPatches/compare/v1.4.0...v1.5.0-dev.1) (2026-12-08)
 
 ### ✨ New Features
