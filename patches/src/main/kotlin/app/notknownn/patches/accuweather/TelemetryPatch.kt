@@ -3,6 +3,7 @@ package app.notknownn.patches.accuweather
 import app.morphe.patcher.extensions.InstructionExtensions.addInstructions
 import app.morphe.patcher.patch.PatchException
 import app.morphe.patcher.patch.patch
+import app.morphe.patcher.util.addMethod
 import app.notknownn.patches.accuweather.Constants.COMPATIBILITY_ACCUWEATHER
 
 @Suppress("unused")
@@ -66,15 +67,13 @@ val accuTelemetryPatch = patch(
         try {
             mutableClassDefBy(webViewClientClass).addMethod(
                 name = "shouldInterceptRequest",
-                accessFlags = com.android.tools.smali.dexlib2.AccessFlags.PUBLIC.value,
+                accessFlags = listOf(com.android.tools.smali.dexlib2.AccessFlags.PUBLIC),
                 returnType = "Landroid/webkit/WebResourceResponse;",
                 parameters = listOf(
                     "Landroid/webkit/WebView;",
                     "Landroid/webkit/WebResourceRequest;"
                 ),
                 smali = """
-                    .locals 4
-
                     invoke-interface {p2}, Landroid/webkit/WebResourceRequest;->getUrl()Landroid/net/Uri;
                     move-result-object v0
                     invoke-virtual {v0}, Landroid/net/Uri;->toString()Ljava/lang/String;
