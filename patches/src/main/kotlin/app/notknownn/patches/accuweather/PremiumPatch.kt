@@ -5,8 +5,9 @@ import app.morphe.patcher.patch.PatchException
 import app.morphe.patcher.patch.patch
 import app.notknownn.patches.accuweather.Constants.COMPATIBILITY_ACCUWEATHER
 import com.android.tools.smali.dexlib2.Opcode
+import com.android.tools.smali.dexlib2.iface.instruction.FiveRegisterInstruction
 import com.android.tools.smali.dexlib2.iface.instruction.ReferenceInstruction
-import com.android.tools.smali.dexlib2.iface.instruction.RegisterInstruction
+import com.android.tools.smali.dexlib2.iface.instruction.RegisterRangeInstruction
 import com.android.tools.smali.dexlib2.iface.reference.MethodReference
 
 private const val PREMIUM_TIER = "PREMIUM_PLUS"
@@ -61,10 +62,11 @@ val accuPremiumPatch = patch(
         // Lpi4;->y at :113, moved into v14 at :184, then consumed by Lo8b.valueOf at :321; it is
         // not written again between :184 and :287. Read it from the call itself so a drift to
         // another local still works (`.locals 23` makes v0..v22 valid).
-        val register = (instructions[branchIndex] as? RegisterInstruction)
-            ?.takeIf { it.registerCount >= 1 }
-            ?.getRegister(0)
-            ?: throw PatchException("Could not read the isNullOrBlank register.")
+        val register = when (val branchInstruction = instructions[branchIndex]) {
+            is FiveRegisterInstruction -> branchInstruction.getRegister(0)
+            is RegisterRangeInstruction -> branchInstruction.startRegister
+            else -> throw PatchException("Could not read the isNullOrBlank register.")
+        }
 
         // Force the app's own SubscriptionOverride path to emit
         // Success{setOf(ActiveSubscription(PREMIUM_PLUS, ""))}. Since that forced set flows

@@ -65,7 +65,7 @@ val accuTelemetryPatch = patch(
         val webViewClientClass = WebViewClientClassFingerprint.classDefOrNull
             ?: throw PatchException("Could not find the AccuWeather WebViewClient (La9).")
         try {
-            mutableClassDefBy(webViewClientClass).addMethod(
+            webViewClientClass.addMethod(
                 name = "shouldInterceptRequest",
                 accessFlags = listOf(com.android.tools.smali.dexlib2.AccessFlags.PUBLIC),
                 returnType = "Landroid/webkit/WebResourceResponse;",
