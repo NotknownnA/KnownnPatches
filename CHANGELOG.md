@@ -1,3 +1,9 @@
+## [1.5.0-dev.3](https://github.com/NotknownnA/KnownnPatches/compare/v1.5.0-dev.2...v1.5.0-dev.3) (2026-12-08)
+
+### 🐛 Bug Fixes
+
+* **patches:** simplify YouCut and OK Transport patch descriptions ([0b7193f](https://github.com/NotknownnA/KnownnPatches/commit/0b7193fe488569697e454bd80c91b9da0f39edab))
+
 ## [1.5.0-dev.2](https://github.com/NotknownnA/KnownnPatches/compare/v1.5.0-dev.1...v1.5.0-dev.2) (2026-12-08)
 
 ### 🐛 Bug Fixes
