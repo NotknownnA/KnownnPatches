@@ -63,7 +63,7 @@ val accuPremiumPatch = patch(
         // not written again between :184 and :287. Read it from the call itself so a drift to
         // another local still works (`.locals 23` makes v0..v22 valid).
         val register = when (val branchInstruction = instructions[branchIndex]) {
-            is FiveRegisterInstruction -> branchInstruction.getRegister(0)
+            is FiveRegisterInstruction -> branchInstruction.registerC
             is RegisterRangeInstruction -> branchInstruction.startRegister
             else -> throw PatchException("Could not read the isNullOrBlank register.")
         }
