@@ -151,3 +151,36 @@ object ReferrerCallbackFingerprint : Fingerprint(
     parameters = listOf("Lo4/C;", "Ljava/lang/String;", "Ljava/lang/String;"),
     strings = listOf("onGetPlayStoreReferrerJSONSuccess"),
 )
+
+// ============================================================
+// PATCH 4 - KnownnPatches backup
+// ============================================================
+
+// Loktransit/MainActivity;->onCreate(Landroid/os/Bundle;)V
+// smali/oktransit/MainActivity.smali:1391 (.locals 10). At :2594 the app calls
+// WebView.addJavascriptInterface with the unique literal "otmAndroidBridge"; the WebView is in
+// v0 at that point (the same register loaded from MainActivity.z at :2573). The instruction match
+// is that call, so the backup patch injects at index + 1 (before the restoreState/loadUrl branch).
+object AddJavascriptInterfaceFingerprint : Fingerprint(
+    definingClass = "Loktransit/MainActivity;",
+    name = "onCreate",
+    returnType = "V",
+    parameters = listOf("Landroid/os/Bundle;"),
+    filters = listOf(
+        methodCall(
+            definingClass = "Landroid/webkit/WebView;",
+            name = "addJavascriptInterface",
+        ),
+    ),
+    strings = listOf("otmAndroidBridge"),
+)
+
+// Loktransit/MainActivity;->onActivityResult(IILandroid/content/Intent;)V
+// smali/oktransit/MainActivity.smali:1286 (.locals 0). The hook only needs p0..p3; the app's own
+// Q-map lookup and invoke-super still run after the injected static call.
+object OnActivityResultFingerprint : Fingerprint(
+    definingClass = "Loktransit/MainActivity;",
+    name = "onActivityResult",
+    returnType = "V",
+    parameters = listOf("I", "I", "Landroid/content/Intent;"),
+)
