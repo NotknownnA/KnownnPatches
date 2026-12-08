@@ -1,3 +1,9 @@
+## [1.5.0-dev.4](https://github.com/NotknownnA/KnownnPatches/compare/v1.5.0-dev.3...v1.5.0-dev.4) (2026-12-08)
+
+### 🐛 Bug Fixes
+
+* **oktransport:** back up all app data, not just whitelisted keys ([c55095a](https://github.com/NotknownnA/KnownnPatches/commit/c55095a5575cd5d11048ceb687fb83d209076d00))
+
 ## [1.5.0-dev.3](https://github.com/NotknownnA/KnownnPatches/compare/v1.5.0-dev.2...v1.5.0-dev.3) (2026-12-08)
 
 ### 🐛 Bug Fixes
