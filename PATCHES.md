@@ -1,6 +1,18 @@
 # Patches
 
-> Generated from `patches-list.json` — **v1.5.0** (`main`) · **16 patches** across **5 apps** · back to [README](README.md)
+> Generated from `patches-list.json` — **v1.6.0-dev.1** (`dev`) · **19 patches** across **6 apps** · back to [README](README.md)
+
+---
+
+## AccuWeather (com.accuweather.android)
+
+**Supported versions:** `21.2.1-1-rc`
+
+| Patch | Details |
+|---|---|
+| **Disable ads** | Removes ads. |
+| **Enable Premium+** | Enables the Premium+ features locally. |
+| **Reduce telemetry** | Reduces analytics and crash reporting. |
 
 ---
 

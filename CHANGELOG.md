@@ -1,3 +1,15 @@
+## [1.6.0-dev.1](https://github.com/NotknownnA/KnownnPatches/compare/v1.5.0...v1.6.0-dev.1) (2026-12-08)
+
+### ✨ New Features
+
+* **accuweather:** add AccuWeather patches ([5f1e681](https://github.com/NotknownnA/KnownnPatches/commit/5f1e68120ad20a44a1f257a79fe1246f93fa7a6f))
+
+### 🐛 Bug Fixes
+
+* **accuweather:** read the first invoke register via registerC ([041a9be](https://github.com/NotknownnA/KnownnPatches/commit/041a9be05db40d3748d45055b2f328dac1d53c6d))
+* **accuweather:** resolve remaining patch compile errors ([b2c7587](https://github.com/NotknownnA/KnownnPatches/commit/b2c75874eb2525950d9e2ea8827037ac81828b75))
+* **accuweather:** use Morphe addMethod API correctly ([1ab9ddc](https://github.com/NotknownnA/KnownnPatches/commit/1ab9ddc4a134f0fd92925f6316f081b3c3c60eea))
+
 ## [1.5.0](https://github.com/NotknownnA/KnownnPatches/compare/v1.4.0...v1.5.0) (2026-12-08)
 
 ### ✨ New Features
