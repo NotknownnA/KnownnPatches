@@ -1,3 +1,13 @@
+## [1.7.0-dev.1](https://github.com/NotknownnA/KnownnPatches/compare/v1.6.0...v1.7.0-dev.1) (2026-12-10)
+
+### ✨ New Features
+
+* **batteryguru:** support 2.5.1.3 and add onboarding/redirect patches ([3a11ddb](https://github.com/NotknownnA/KnownnPatches/commit/3a11ddb2469c64b65007df650dfc3558a6381b80))
+
+### 🐛 Bug Fixes
+
+* **accuweather:** keep 21.2.1 target and guard WebView hook ([ea35469](https://github.com/NotknownnA/KnownnPatches/commit/ea354695502ecfb55214d284bdb7c38c5046abe9))
+
 ## [1.6.0](https://github.com/NotknownnA/KnownnPatches/compare/v1.5.0...v1.6.0) (2026-12-08)
 
 ### ✨ New Features
