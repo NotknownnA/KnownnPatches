@@ -1,3 +1,9 @@
+## [1.7.0-dev.3](https://github.com/NotknownnA/KnownnPatches/compare/v1.7.0-dev.2...v1.7.0-dev.3) (2026-12-10)
+
+### 🐛 Bug Fixes
+
+* **batteryguru:** remove duplicate smali type terminators ([05e949c](https://github.com/NotknownnA/KnownnPatches/commit/05e949c964436bb141fa3474426663adad4a87ac))
+
 ## [1.7.0-dev.2](https://github.com/NotknownnA/KnownnPatches/compare/v1.7.0-dev.1...v1.7.0-dev.2) (2026-12-10)
 
 ## [1.7.0-dev.1](https://github.com/NotknownnA/KnownnPatches/compare/v1.6.0...v1.7.0-dev.1) (2026-12-10)
