@@ -64,40 +64,48 @@ val accuTelemetryPatch = patch(
         // suppression above still stands and this is skipped.
         val webViewClientClass = WebViewClientClassFingerprint.classDefOrNull
             ?: throw PatchException("Could not find the AccuWeather WebViewClient (La9).")
-        try {
-            webViewClientClass.addMethod(
-                name = "shouldInterceptRequest",
-                accessFlags = listOf(com.android.tools.smali.dexlib2.AccessFlags.PUBLIC),
-                returnType = "Landroid/webkit/WebResourceResponse;",
-                parameters = listOf(
-                    "Landroid/webkit/WebView;",
-                    "Landroid/webkit/WebResourceRequest;"
-                ),
-                smali = """
-                    invoke-interface {p2}, Landroid/webkit/WebResourceRequest;->getUrl()Landroid/net/Uri;
-                    move-result-object v0
-                    invoke-virtual {v0}, Landroid/net/Uri;->toString()Ljava/lang/String;
-                    move-result-object v0
-                    const-string v1, "ketchcdn.com"
-                    invoke-virtual {v0, v1}, Ljava/lang/String;->contains(Ljava/lang/CharSequence;)Z
-                    move-result v0
-                    if-eqz v0, :kp_not_ketch
 
-                    new-instance v0, Landroid/webkit/WebResourceResponse;
-                    const-string v1, "text/plain"
-                    const-string v2, "utf-8"
-                    const/4 v3, 0x0
-                    invoke-direct {v0, v1, v2, v3}, Landroid/webkit/WebResourceResponse;-><init>(Ljava/lang/String;Ljava/lang/String;Ljava/io/InputStream;)V
-                    return-object v0
+        // addMethod throws if the method already exists; guard so a future build that adds
+        // shouldInterceptRequest is a clean skip rather than an exception-driven skip.
+        if (webViewClientClass.methods.none { method ->
+                method.name == "shouldInterceptRequest" &&
+                    method.returnType.toString() == "Landroid/webkit/WebResourceResponse;"
+            }) {
+            try {
+                webViewClientClass.addMethod(
+                    name = "shouldInterceptRequest",
+                    accessFlags = listOf(com.android.tools.smali.dexlib2.AccessFlags.PUBLIC),
+                    returnType = "Landroid/webkit/WebResourceResponse;",
+                    parameters = listOf(
+                        "Landroid/webkit/WebView;",
+                        "Landroid/webkit/WebResourceRequest;"
+                    ),
+                    smali = """
+                        invoke-interface {p2}, Landroid/webkit/WebResourceRequest;->getUrl()Landroid/net/Uri;
+                        move-result-object v0
+                        invoke-virtual {v0}, Landroid/net/Uri;->toString()Ljava/lang/String;
+                        move-result-object v0
+                        const-string v1, "ketchcdn.com"
+                        invoke-virtual {v0, v1}, Ljava/lang/String;->contains(Ljava/lang/CharSequence;)Z
+                        move-result v0
+                        if-eqz v0, :kp_not_ketch
 
-                    :kp_not_ketch
-                    invoke-super {p0, p1, p2}, Landroid/webkit/WebViewClient;->shouldInterceptRequest(Landroid/webkit/WebView;Landroid/webkit/WebResourceRequest;)Landroid/webkit/WebResourceResponse;
-                    move-result-object v0
-                    return-object v0
-                """
-            )
-        } catch (e: Exception) {
-            // Do not fail the whole telemetry patch because of the optional web-side hook.
+                        new-instance v0, Landroid/webkit/WebResourceResponse;
+                        const-string v1, "text/plain"
+                        const-string v2, "utf-8"
+                        const/4 v3, 0x0
+                        invoke-direct {v0, v1, v2, v3}, Landroid/webkit/WebResourceResponse;-><init>(Ljava/lang/String;Ljava/lang/String;Ljava/io/InputStream;)V
+                        return-object v0
+
+                        :kp_not_ketch
+                        invoke-super {p0, p1, p2}, Landroid/webkit/WebViewClient;->shouldInterceptRequest(Landroid/webkit/WebView;Landroid/webkit/WebResourceRequest;)Landroid/webkit/WebResourceResponse;
+                        move-result-object v0
+                        return-object v0
+                    """
+                )
+            } catch (e: Exception) {
+                // Do not fail the whole telemetry patch because of the optional web-side hook.
+            }
         }
     }
 }
