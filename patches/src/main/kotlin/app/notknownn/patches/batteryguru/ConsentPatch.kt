@@ -82,7 +82,7 @@ val consentPatch = patch(
         consent.addInstructions(
             0,
             """
-                sget-object v0, $unitType->$unitField:$unitType;
+                sget-object v0, $unitType->$unitField:$unitType
                 return-object v0
             """
         )

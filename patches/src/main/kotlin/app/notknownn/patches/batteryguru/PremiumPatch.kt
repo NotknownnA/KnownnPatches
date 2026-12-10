@@ -64,7 +64,7 @@ val premiumPatch = patch(
             0,
             """
                 sget-object p1, Ljava/lang/Boolean;->TRUE:Ljava/lang/Boolean;
-                iget-object p0, p0, $premiumClassType->${flowField.name}:$flowType;
+                iget-object p0, p0, $premiumClassType->${flowField.name}:$flowType
                 invoke-virtual {p0, p1}, $flowType->${postMethod.name}(Ljava/lang/Object;)V
                 return-void
             """
@@ -118,7 +118,7 @@ val premiumPatch = patch(
         getter.addInstructions(
             0,
             """
-                iget-object p0, p0, $premiumClassType->${flowField.name}:$flowType;
+                iget-object p0, p0, $premiumClassType->${flowField.name}:$flowType
                 return-object p0
             """
         )
