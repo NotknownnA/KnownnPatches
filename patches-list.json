@@ -1,6 +1,6 @@
 {
   "NOTE": "Do NOT manually edit this file. This file is automatically updated when semantic release (release.yml) runs. Manually editing this file can break your releases and break third party tools that use this file.",
-  "version": "1.7.0",
+  "version": "1.8.0-dev.1",
   "patches": [
     {
       "name": "Bypass native signature check",
@@ -98,6 +98,13 @@
           "signatures": null,
           "formFactor": "MOBILE",
           "targets": [
+            {
+              "version": "21.2.2-1-rc",
+              "versionCodes": null,
+              "isExperimental": false,
+              "minSdk": 32,
+              "description": null
+            },
             {
               "version": "21.2.1-1-rc",
               "versionCodes": null,
@@ -342,6 +349,13 @@
           "formFactor": "MOBILE",
           "targets": [
             {
+              "version": "21.2.2-1-rc",
+              "versionCodes": null,
+              "isExperimental": false,
+              "minSdk": 32,
+              "description": null
+            },
+            {
               "version": "21.2.1-1-rc",
               "versionCodes": null,
               "isExperimental": false,
@@ -557,6 +571,13 @@
           "signatures": null,
           "formFactor": "MOBILE",
           "targets": [
+            {
+              "version": "21.2.2-1-rc",
+              "versionCodes": null,
+              "isExperimental": false,
+              "minSdk": 32,
+              "description": null
+            },
             {
               "version": "21.2.1-1-rc",
               "versionCodes": null,

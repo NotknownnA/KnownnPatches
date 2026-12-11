@@ -1,12 +1,12 @@
 # Patches
 
-> Generated from `patches-list.json` — **v1.7.0** (`main`) · **25 patches** across **6 apps** · back to [README](README.md)
+> Generated from `patches-list.json` — **v1.8.0-dev.1** (`dev`) · **25 patches** across **6 apps** · back to [README](README.md)
 
 ---
 
 ## AccuWeather (com.accuweather.android)
 
-**Supported versions:** `21.2.1-1-rc`
+**Supported versions:** `21.2.2-1-rc` `21.2.1-1-rc`
 
 | Patch | Details |
 |---|---|
