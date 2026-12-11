@@ -1,7 +1,7 @@
 {
-  "created_at": "2026-12-10T23:08:45",
-  "description": "## [1.8.0-dev.1](https://github.com/NotknownnA/KnownnPatches/compare/v1.7.0...v1.8.0-dev.1) (2026-12-10)\n\n### ✨ New Features\n\n* **accuweather:** support 21.2.2-1-rc alongside 21.2.1-1-rc ([4cf0fcb](https://github.com/NotknownnA/KnownnPatches/commit/4cf0fcbf6c5ecc9b1b55ab85989d0bfb806d6de7))",
-  "download_url": "https://github.com/NotknownnA/KnownnPatches/releases/download/v1.8.0-dev.1/patches-1.8.0-dev.1.mpp",
+  "created_at": "2026-12-11T16:36:36",
+  "description": "## [1.8.0](https://github.com/NotknownnA/KnownnPatches/compare/v1.7.0...v1.8.0) (2026-12-11)\n\n### ✨ New Features\n\n* **accuweather:** support 21.2.2-1-rc alongside 21.2.1-1-rc ([4cf0fcb](https://github.com/NotknownnA/KnownnPatches/commit/4cf0fcbf6c5ecc9b1b55ab85989d0bfb806d6de7))\n* release AccuWeather 21.2.2 support ([6d2645c](https://github.com/NotknownnA/KnownnPatches/commit/6d2645c317b5602d74260d5b025d741f077debb1))",
+  "download_url": "https://github.com/NotknownnA/KnownnPatches/releases/download/v1.8.0/patches-1.8.0.mpp",
   "signature_download_url": "",
-  "version": "1.8.0-dev.1"
+  "version": "1.8.0"
 }
