@@ -1,3 +1,10 @@
+## [1.8.0](https://github.com/NotknownnA/KnownnPatches/compare/v1.7.0...v1.8.0) (2026-12-11)
+
+### ✨ New Features
+
+* **accuweather:** support 21.2.2-1-rc alongside 21.2.1-1-rc ([4cf0fcb](https://github.com/NotknownnA/KnownnPatches/commit/4cf0fcbf6c5ecc9b1b55ab85989d0bfb806d6de7))
+* release AccuWeather 21.2.2 support ([6d2645c](https://github.com/NotknownnA/KnownnPatches/commit/6d2645c317b5602d74260d5b025d741f077debb1))
+
 ## [1.8.0-dev.1](https://github.com/NotknownnA/KnownnPatches/compare/v1.7.0...v1.8.0-dev.1) (2026-12-10)
 
 ### ✨ New Features
