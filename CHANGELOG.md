@@ -1,3 +1,9 @@
+## [1.9.0-dev.1](https://github.com/NotknownnA/KnownnPatches/compare/v1.8.0...v1.9.0-dev.1) (2026-12-11)
+
+### ✨ New Features
+
+* **batteryguru:** merge premium redirect and glyph into Enable premium ([99ebca3](https://github.com/NotknownnA/KnownnPatches/commit/99ebca3db6c46c269872ec9b8b7f54e0c92a35bf))
+
 ## [1.8.0](https://github.com/NotknownnA/KnownnPatches/compare/v1.7.0...v1.8.0) (2026-12-11)
 
 ### ✨ New Features
