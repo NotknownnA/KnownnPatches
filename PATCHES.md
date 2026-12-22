@@ -1,6 +1,6 @@
 # Patches
 
-> Generated from `patches-list.json` — **v1.9.0** (`main`) · **23 patches** across **6 apps** · back to [README](README.md)
+> Generated from `patches-list.json` — **v1.10.0-dev.1** (`dev`) · **23 patches** across **6 apps** · back to [README](README.md)
 
 ---
 
@@ -56,11 +56,11 @@
 
 ## Smart Launcher (ginlemon.flowerfree)
 
-**Supported versions:** `6.6 build 030`
+**Supported versions:** `6.6 build 033`
 
 | Patch | Details |
 |---|---|
-| **Disable signature check** | Spoofs the certificate hash and disables the anti-tamper System.exit kill switch. |
+| **Disable signature check** | Spoofs the certificate SHA-1 helper output so the anti-tamper check accepts the re-signed build. |
 | **Disable telemetry** | Disables analytics and Crashlytics collection. |
 | **Enable premium** | Unlocks premium features. |
 | **Hide promotions** | Removes promotion rows, screens and promo push handling. |
