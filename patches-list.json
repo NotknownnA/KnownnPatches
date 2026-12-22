@@ -1,6 +1,6 @@
 {
   "NOTE": "Do NOT manually edit this file. This file is automatically updated when semantic release (release.yml) runs. Manually editing this file can break your releases and break third party tools that use this file.",
-  "version": "1.10.0",
+  "version": "1.11.0-dev.1",
   "patches": [
     {
       "name": "Bypass native signature check",
@@ -133,7 +133,7 @@
           "formFactor": "MOBILE",
           "targets": [
             {
-              "version": "2.5.1.3",
+              "version": "2.5.1.5",
               "versionCodes": null,
               "isExperimental": false,
               "minSdk": 32,
@@ -173,7 +173,7 @@
     },
     {
       "name": "Disable rewarded ads",
-      "description": "Also blocks user-initiated rewarded video ads (opt-in).",
+      "description": "Blocks user-initiated rewarded video ads (opt-in).",
       "default": false,
       "category": null,
       "compatiblePackages": [
@@ -187,7 +187,7 @@
           "formFactor": "MOBILE",
           "targets": [
             {
-              "version": "2.5.1.3",
+              "version": "2.5.1.5",
               "versionCodes": null,
               "isExperimental": false,
               "minSdk": 32,
@@ -342,7 +342,7 @@
     },
     {
       "name": "Enable premium",
-      "description": "Unlocks premium features and removes the premium entry points.",
+      "description": "Unlocks premium features.",
       "default": true,
       "category": null,
       "compatiblePackages": [
@@ -356,7 +356,7 @@
           "formFactor": "MOBILE",
           "targets": [
             {
-              "version": "2.5.1.3",
+              "version": "2.5.1.5",
               "versionCodes": null,
               "isExperimental": false,
               "minSdk": 32,
@@ -591,33 +591,6 @@
       "options": []
     },
     {
-      "name": "Remove privacy policy checkbox",
-      "description": "Skips the onboarding privacy-policy acceptance row and keeps Next enabled.",
-      "default": true,
-      "category": null,
-      "compatiblePackages": [
-        {
-          "packageName": "com.paget96.batteryguru",
-          "name": "Battery Guru",
-          "description": null,
-          "apkFileType": "APKS",
-          "appIconColor": "#00C853",
-          "signatures": null,
-          "formFactor": "MOBILE",
-          "targets": [
-            {
-              "version": "2.5.1.3",
-              "versionCodes": null,
-              "isExperimental": false,
-              "minSdk": 32,
-              "description": null
-            }
-          ]
-        }
-      ],
-      "options": []
-    },
-    {
       "name": "Skip consent prompt",
       "description": "Skips UMP consent gathering on startup.",
       "default": true,
@@ -633,7 +606,7 @@
           "formFactor": "MOBILE",
           "targets": [
             {
-              "version": "2.5.1.3",
+              "version": "2.5.1.5",
               "versionCodes": null,
               "isExperimental": false,
               "minSdk": 32,
