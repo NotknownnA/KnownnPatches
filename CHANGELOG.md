@@ -1,3 +1,10 @@
+## [1.10.0](https://github.com/NotknownnA/KnownnPatches/compare/v1.9.0...v1.10.0) (2026-12-22)
+
+### ✨ New Features
+
+* release Smart Launcher 6.6 build 033 support ([2f4c044](https://github.com/NotknownnA/KnownnPatches/commit/2f4c044667c8e57698ae8f261a2294eb2149efe1))
+* **smartlauncher:** support 6.6 build 033 ([f01a3ee](https://github.com/NotknownnA/KnownnPatches/commit/f01a3ee265c4b1175afe898d4eaa50a6ab1fe61a))
+
 ## [1.10.0-dev.1](https://github.com/NotknownnA/KnownnPatches/compare/v1.9.0...v1.10.0-dev.1) (2026-12-22)
 
 ### ✨ New Features
