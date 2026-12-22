@@ -1,3 +1,10 @@
+## [1.12.0](https://github.com/NotknownnA/KnownnPatches/compare/v1.11.0...v1.12.0) (2026-12-22)
+
+### ✨ New Features
+
+* **fing:** support 12.13.7 ([608b3c2](https://github.com/NotknownnA/KnownnPatches/commit/608b3c29b5c403c0a42a90a6d4140c6758d9bee4))
+* release Fing 12.13.7 support ([7a937a7](https://github.com/NotknownnA/KnownnPatches/commit/7a937a7c1c38c05b5520dcd78e366e1c2b39ae24))
+
 ## [1.12.0-dev.1](https://github.com/NotknownnA/KnownnPatches/compare/v1.11.0...v1.12.0-dev.1) (2026-12-22)
 
 ### ✨ New Features
