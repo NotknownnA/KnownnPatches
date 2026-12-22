@@ -1,7 +1,7 @@
 {
-  "created_at": "2026-12-22T19:44:37",
-  "description": "## [1.11.0](https://github.com/NotknownnA/KnownnPatches/compare/v1.10.0...v1.11.0) (2026-12-22)\n\n### ✨ New Features\n\n* **batteryguru:** support 2.5.1.5 (Play 750 + community 752) ([6cdea32](https://github.com/NotknownnA/KnownnPatches/commit/6cdea320a85c528aa425b6125584592fe8bde1b5))\n* release Battery Guru 2.5.1.5 support (Play + community) ([a5a3b04](https://github.com/NotknownnA/KnownnPatches/commit/a5a3b042803ee189e37ecc60c62d212337a9d46c))",
-  "download_url": "https://github.com/NotknownnA/KnownnPatches/releases/download/v1.11.0/patches-1.11.0.mpp",
+  "created_at": "2026-12-22T20:03:51",
+  "description": "## [1.12.0-dev.1](https://github.com/NotknownnA/KnownnPatches/compare/v1.11.0...v1.12.0-dev.1) (2026-12-22)\n\n### ✨ New Features\n\n* **fing:** support 12.13.7 ([608b3c2](https://github.com/NotknownnA/KnownnPatches/commit/608b3c29b5c403c0a42a90a6d4140c6758d9bee4))",
+  "download_url": "https://github.com/NotknownnA/KnownnPatches/releases/download/v1.12.0-dev.1/patches-1.12.0-dev.1.mpp",
   "signature_download_url": "",
-  "version": "1.11.0"
+  "version": "1.12.0-dev.1"
 }

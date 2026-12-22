@@ -1,3 +1,9 @@
+## [1.12.0-dev.1](https://github.com/NotknownnA/KnownnPatches/compare/v1.11.0...v1.12.0-dev.1) (2026-12-22)
+
+### ✨ New Features
+
+* **fing:** support 12.13.7 ([608b3c2](https://github.com/NotknownnA/KnownnPatches/commit/608b3c29b5c403c0a42a90a6d4140c6758d9bee4))
+
 ## [1.11.0](https://github.com/NotknownnA/KnownnPatches/compare/v1.10.0...v1.11.0) (2026-12-22)
 
 ### ✨ New Features

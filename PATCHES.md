@@ -1,6 +1,6 @@
 # Patches
 
-> Generated from `patches-list.json` — **v1.11.0** (`main`) · **22 patches** across **6 apps** · back to [README](README.md)
+> Generated from `patches-list.json` — **v1.12.0-dev.1** (`dev`) · **22 patches** across **6 apps** · back to [README](README.md)
 
 ---
 
@@ -31,7 +31,7 @@
 
 ## Fing (com.overlook.android.fing)
 
-**Supported versions:** `12.13.6`
+**Supported versions:** `12.13.7`
 
 | Patch | Details |
 |---|---|
