@@ -77,7 +77,7 @@ val afvProPatch = patch(
         constructor.replaceInstruction(
             statusReadIndex,
             "sget-object v$statusRegister, " +
-                "${SUBSCRIPTION_STATUS_ENUM}->${SUBSCRIBED_FIELD}:${SUBSCRIPTION_STATUS_ENUM};"
+                "${SUBSCRIPTION_STATUS_ENUM}->${SUBSCRIBED_FIELD}:${SUBSCRIPTION_STATUS_ENUM}"
         )
 
         // wl/j.e()Lyl/x;: always report the local subscription state as Subscribed.
@@ -86,7 +86,7 @@ val afvProPatch = patch(
         stateAccessor.addInstructions(
             0,
             """
-                sget-object v0, ${SUBSCRIPTION_STATUS_ENUM}->${SUBSCRIBED_FIELD}:${SUBSCRIPTION_STATUS_ENUM};
+                sget-object v0, ${SUBSCRIPTION_STATUS_ENUM}->${SUBSCRIBED_FIELD}:${SUBSCRIPTION_STATUS_ENUM}
                 return-object v0
             """
         )
@@ -98,7 +98,7 @@ val afvProPatch = patch(
             )
         stateHolder.addInstructions(
             0,
-            "sget-object p1, ${SUBSCRIPTION_STATUS_ENUM}->${SUBSCRIBED_FIELD}:${SUBSCRIPTION_STATUS_ENUM};"
+            "sget-object p1, ${SUBSCRIPTION_STATUS_ENUM}->${SUBSCRIBED_FIELD}:${SUBSCRIPTION_STATUS_ENUM}"
         )
     }
 }
