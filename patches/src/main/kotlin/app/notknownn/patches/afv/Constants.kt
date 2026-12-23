@@ -20,7 +20,7 @@ object Constants {
             )
         )
     )
-}
 
-internal const val AFV_VERSION_HINT =
-    "This patch was written for Android File Viewer 5.2 (versionCode 8000230)."
+    internal const val AFV_VERSION_HINT =
+        "This patch was written for Android File Viewer 5.2 (versionCode 8000230)."
+}
