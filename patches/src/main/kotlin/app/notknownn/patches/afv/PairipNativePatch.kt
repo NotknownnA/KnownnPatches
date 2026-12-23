@@ -2,6 +2,7 @@ package app.notknownn.patches.afv
 
 import app.morphe.patcher.patch.PatchException
 import app.morphe.patcher.patch.resourceFile
+import app.notknownn.patches.afv.Constants.AFV_VERSION_HINT
 import java.io.DataInputStream
 import java.io.File
 import java.io.FileInputStream
