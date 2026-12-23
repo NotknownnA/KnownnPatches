@@ -1,3 +1,9 @@
+## [1.13.0-dev.2](https://github.com/NotknownnA/KnownnPatches/compare/v1.13.0-dev.1...v1.13.0-dev.2) (2026-12-23)
+
+### 🐛 Bug Fixes
+
+* **afv:** drop duplicate semicolon in Pro patch smali ([cc2622c](https://github.com/NotknownnA/KnownnPatches/commit/cc2622cfc2d8fb6c40162859629fa8f2d1488d24))
+
 ## [1.13.0-dev.1](https://github.com/NotknownnA/KnownnPatches/compare/v1.12.0...v1.13.0-dev.1) (2026-12-23)
 
 ### ✨ New Features
