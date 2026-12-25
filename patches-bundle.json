@@ -1,7 +1,7 @@
 {
-  "created_at": "2026-12-25T15:12:02",
-  "description": "## [1.14.0](https://github.com/NotknownnA/KnownnPatches/compare/v1.13.0...v1.14.0) (2026-12-25)\n\n### ✨ New Features\n\n* **afv:** support Android File Viewer 5.2.1 ([5e223cd](https://github.com/NotknownnA/KnownnPatches/commit/5e223cd7aee87aa997ab9c919c0522bbc11af014))\n* release Android File Viewer 5.2.1 support ([5db7c62](https://github.com/NotknownnA/KnownnPatches/commit/5db7c626b154e8cdbe051f55f7935412e925a313))\n\n### 🐛 Bug Fixes\n\n* **afv:** order crashlytics fingerprint filters for 5.2.1 ([ae0e8e9](https://github.com/NotknownnA/KnownnPatches/commit/ae0e8e92f50598348b1c51011b27dbfa2749a1b1))",
-  "download_url": "https://github.com/NotknownnA/KnownnPatches/releases/download/v1.14.0/patches-1.14.0.mpp",
+  "created_at": "2026-12-25T15:24:31",
+  "description": "## [1.15.0-dev.1](https://github.com/NotknownnA/KnownnPatches/compare/v1.14.0...v1.15.0-dev.1) (2026-12-25)\n\n### ✨ New Features\n\n* **accuweather:** support 21.2.3-1-rc ([cd59b33](https://github.com/NotknownnA/KnownnPatches/commit/cd59b3399d97b3d72076e9ea73b4db41334052a9))",
+  "download_url": "https://github.com/NotknownnA/KnownnPatches/releases/download/v1.15.0-dev.1/patches-1.15.0-dev.1.mpp",
   "signature_download_url": "",
-  "version": "1.14.0"
+  "version": "1.15.0-dev.1"
 }
