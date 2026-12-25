@@ -1,3 +1,15 @@
+## [1.14.0-dev.2](https://github.com/NotknownnA/KnownnPatches/compare/v1.14.0-dev.1...v1.14.0-dev.2) (2026-12-25)
+
+### 🐛 Bug Fixes
+
+* **afv:** order crashlytics fingerprint filters for 5.2.1 ([ae0e8e9](https://github.com/NotknownnA/KnownnPatches/commit/ae0e8e92f50598348b1c51011b27dbfa2749a1b1))
+
+## [1.14.0-dev.1](https://github.com/NotknownnA/KnownnPatches/compare/v1.13.0...v1.14.0-dev.1) (2026-12-25)
+
+### ✨ New Features
+
+* **afv:** support Android File Viewer 5.2.1 ([5e223cd](https://github.com/NotknownnA/KnownnPatches/commit/5e223cd7aee87aa997ab9c919c0522bbc11af014))
+
 ## [1.13.0](https://github.com/NotknownnA/KnownnPatches/compare/v1.12.0...v1.13.0) (2026-12-23)
 
 ### ✨ New Features
