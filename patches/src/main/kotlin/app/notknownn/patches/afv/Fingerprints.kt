@@ -157,8 +157,10 @@ object AnalyticsSessionFingerprint : Fingerprint(
 object CrashReporterRecordFingerprint : Fingerprint(
     returnType = "V",
     parameters = listOf("Ljava/lang/Throwable;"),
+    // Filters are an ordered sequence: each one must match AFTER the previous one.
+    // In the method the lambda trampoline is instantiated first, then scheduled on Lfh/b.
     filters = listOf(
-        methodCall(smali = "Lfh/b;->a(Ljava/lang/Runnable;)Lqd/o;"),
         methodCall(smali = "La7/m;-><init>(ILjava/lang/Object;Ljava/lang/Object;)V"),
+        methodCall(smali = "Lfh/b;->a(Ljava/lang/Runnable;)Lqd/o;"),
     ),
 )
