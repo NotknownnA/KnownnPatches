@@ -1,3 +1,9 @@
+## [1.14.0-dev.1](https://github.com/NotknownnA/KnownnPatches/compare/v1.13.0...v1.14.0-dev.1) (2026-12-25)
+
+### ✨ New Features
+
+* **afv:** support Android File Viewer 5.2.1 ([5e223cd](https://github.com/NotknownnA/KnownnPatches/commit/5e223cd7aee87aa997ab9c919c0522bbc11af014))
+
 ## [1.13.0](https://github.com/NotknownnA/KnownnPatches/compare/v1.12.0...v1.13.0) (2026-12-23)
 
 ### ✨ New Features
