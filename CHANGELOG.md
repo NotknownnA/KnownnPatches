@@ -1,3 +1,9 @@
+## [1.16.0-dev.3](https://github.com/NotknownnA/KnownnPatches/compare/v1.16.0-dev.2...v1.16.0-dev.3) (2026-12-27)
+
+### 🐛 Bug Fixes
+
+* **smartlauncher:** fix dual-wallpaper capture hook index (VerifyError) ([5557c30](https://github.com/NotknownnA/KnownnPatches/commit/5557c30ee90858cf3b9205293ce2378a93815f2d))
+
 ## [1.16.0-dev.2](https://github.com/NotknownnA/KnownnPatches/compare/v1.16.0-dev.1...v1.16.0-dev.2) (2026-12-27)
 
 ### ✨ New Features
