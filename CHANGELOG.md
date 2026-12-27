@@ -1,3 +1,15 @@
+## [1.16.0](https://github.com/NotknownnA/KnownnPatches/compare/v1.15.0...v1.16.0) (2026-12-27)
+
+### ✨ New Features
+
+* release Smart Launcher 6.6 build 031 support with dual light/dark wallpaper ([c0de7f5](https://github.com/NotknownnA/KnownnPatches/commit/c0de7f5e0257cde89124c463d3b93e35456fdbba))
+* **smartlauncher:** add dual light/dark wallpaper mod for 6.6 build 031 ([551e076](https://github.com/NotknownnA/KnownnPatches/commit/551e0768757637fd2e2188f5b48db20636eab4a2))
+* **smartlauncher:** support 6.6 build 031 ([a2e0559](https://github.com/NotknownnA/KnownnPatches/commit/a2e055918a9998b0cc165684e323916abe0b6b85))
+
+### 🐛 Bug Fixes
+
+* **smartlauncher:** fix dual-wallpaper capture hook index (VerifyError) ([5557c30](https://github.com/NotknownnA/KnownnPatches/commit/5557c30ee90858cf3b9205293ce2378a93815f2d))
+
 ## [1.16.0-dev.3](https://github.com/NotknownnA/KnownnPatches/compare/v1.16.0-dev.2...v1.16.0-dev.3) (2026-12-27)
 
 ### 🐛 Bug Fixes
