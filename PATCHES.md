@@ -1,6 +1,6 @@
 # Patches
 
-> Generated from `patches-list.json` — **v1.15.0** (`main`) · **25 patches** across **7 apps** · back to [README](README.md)
+> Generated from `patches-list.json` — **v1.16.0-dev.1** (`dev`) · **25 patches** across **7 apps** · back to [README](README.md)
 
 ---
 
@@ -67,15 +67,15 @@
 
 ## Smart Launcher (ginlemon.flowerfree)
 
-**Supported versions:** `6.6 build 033`
+**Supported versions:** `6.6 build 031`
 
 | Patch | Details |
 |---|---|
 | **Disable signature check** | Spoofs the certificate SHA-1 helper output so the anti-tamper check accepts the re-signed build. |
 | **Disable telemetry** | Disables analytics and Crashlytics collection. |
 | **Enable premium** | Unlocks premium features. |
-| **Hide promotions** | Removes promotion rows, screens and promo push handling. |
-| **Remove privacy gate** | Removes the first-run privacy/terms gate and enables the continue action. |
+| **Hide promotions** | Removes promotion rows, rating/survey prompts and the tips area. |
+| **Remove privacy gate** | Removes the first-run privacy/terms gate (terms pre-accepted and Continue enabled) while keeping the terms text and checkbox visible in onboarding. |
 
 ---
 
