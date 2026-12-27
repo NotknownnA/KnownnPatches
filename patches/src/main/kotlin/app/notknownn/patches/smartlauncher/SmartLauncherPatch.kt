@@ -18,7 +18,7 @@ val smartLauncherPremiumPatch = patch(
     compatibleWith(COMPATIBILITY_SMART_LAUNCHER)
 
     execute {
-        // uf9.b()Z: report the purchasable item as active.
+        // ze9.b()Z: report the purchasable item as active.
         // Full-body replacement; index 0 is the first instruction in the pristine method.
         PremiumActiveFingerprint.method.addInstructions(
             0,
@@ -28,7 +28,7 @@ val smartLauncherPremiumPatch = patch(
             """
         )
 
-        // o1a.<init>(ZZ)V: force both license status booleans to true.
+        // b1a.<init>(ZZ)V: force both license status booleans to true.
         LicenseStatusCtorFingerprint.method.addInstructions(
             0,
             """
@@ -59,7 +59,7 @@ val smartLauncherTelemetryPatch = patch(
             "sget-object v2, Ljava/lang/Boolean;->FALSE:Ljava/lang/Boolean;"
         )
 
-        // hm4.d(Z)V, index 0: force the Crashlytics collection flag to false.
+        // il4.d(Z)V, index 0: force the Crashlytics collection flag to false.
         CrashlyticsCollectionFingerprint.method.addInstructions(
             0,
             "const/4 p1, 0x0"
@@ -80,7 +80,7 @@ val smartLauncherSignaturePatch = patch(
     compatibleWith(COMPATIBILITY_SMART_LAUNCHER)
 
     execute {
-        // la8.n([B)Ljava/lang/String;, index 0: return the debug certificate SHA-1
+        // qa8.n([B)Ljava/lang/String;, index 0: return the release certificate SHA-1
         // instead of computing the hash of the APK signing certificate.
         SignatureCheckFingerprint.method.addInstructions(
             0,
@@ -99,14 +99,14 @@ val smartLauncherSignaturePatch = patch(
 @Suppress("unused")
 val smartLauncherPromotionsPatch = patch(
     name = "Hide promotions",
-    description = "Removes promotion rows, screens and promo push handling.",
+    description = "Removes promotion rows, rating/survey prompts and the tips area.",
     default = true
 ) {
     compatibleWith(COMPATIBILITY_SMART_LAUNCHER)
 
     execute {
-        // k0a.<init>(...), index 0: clamp the remote-config promo flags to false
-        // (p6, p12, p13, p26, p27).
+        // xz9.<init>(...), index 0: clamp the remote-config promo flags to false
+        // (p6, p12, p13, p26, p27 = fields f, j, k, x, y).
         PromoConfigCtorFingerprint.method.addInstructions(
             0,
             """
@@ -118,13 +118,13 @@ val smartLauncherPromotionsPatch = patch(
             """
         )
 
-        // tod.G()Z, index 7: force the promo flag read to false.
+        // j66.I()Z, index 7: force the rating-activity flag read to false.
         PromoGateFingerprint.method.replaceInstruction(
             7,
             "const/4 v0, 0x0"
         )
 
-        // tod.w(Landroid/app/Activity;)V, index 0: never show the promotion screen.
+        // j66.C(Landroid/app/Activity;)V, index 0: never open the rating/promo screen.
         PromoScreenFingerprint.method.addInstructions(
             0,
             "return-void"
@@ -142,7 +142,7 @@ val smartLauncherPromotionsPatch = patch(
             "const/4 v0, 0x0"
         )
 
-        // i1b.b()Z: report the seasonal promo as inactive.
+        // s0b.b()Z: report the seasonal promo as inactive.
         SeasonalPromoFingerprint.method.addInstructions(
             0,
             """
@@ -160,29 +160,26 @@ val smartLauncherPromotionsPatch = patch(
 @Suppress("unused")
 val smartLauncherPrivacyPatch = patch(
     name = "Remove privacy gate",
-    description = "Removes the first-run privacy/terms gate and enables the continue action.",
+    description = "Removes the first-run privacy/terms gate (terms pre-accepted and Continue enabled) while keeping the terms text and checkbox visible in onboarding.",
     default = true
 ) {
     compatibleWith(COMPATIBILITY_SMART_LAUNCHER)
 
     execute {
-        // bp2.<init>()V, index 3: seed the onboarding/privacy state with terms accepted.
+        // dp2.<init>()V, index 3: seed the onboarding state with terms accepted.
         OnboardingInitFingerprint.method.replaceInstruction(
             3,
             "const/4 v2, 0x1"
         )
 
-        // mo2.invoke()Ljava/lang/Object;, index 42: force the consent gate to the
+        // no2.invoke()Ljava/lang/Object;, index 45: force the consent gate to the
         // accept/navigation path.
         ConsentGateFingerprint.method.replaceInstruction(
-            42,
+            45,
             "const/4 p0, 0x1"
         )
 
-        // lw9.s(ZLl15;ZLr82;I)V, index 0: no-op the terms/privacy UI block.
-        TermsUiFingerprint.method.addInstructions(
-            0,
-            "return-void"
-        )
+        // NOTE: the terms/privacy composable (uv9.q) is intentionally NOT patched so
+        // users can still read the Terms of Service and Privacy Policy in onboarding.
     }
 }
