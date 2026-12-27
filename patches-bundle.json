@@ -1,7 +1,7 @@
 {
-  "created_at": "2026-12-27T16:08:02",
-  "description": "## [1.16.0-dev.2](https://github.com/NotknownnA/KnownnPatches/compare/v1.16.0-dev.1...v1.16.0-dev.2) (2026-12-27)\n\n### ✨ New Features\n\n* **smartlauncher:** add dual light/dark wallpaper mod for 6.6 build 031 ([551e076](https://github.com/NotknownnA/KnownnPatches/commit/551e0768757637fd2e2188f5b48db20636eab4a2))",
-  "download_url": "https://github.com/NotknownnA/KnownnPatches/releases/download/v1.16.0-dev.2/patches-1.16.0-dev.2.mpp",
+  "created_at": "2026-12-27T16:40:49",
+  "description": "## [1.16.0-dev.3](https://github.com/NotknownnA/KnownnPatches/compare/v1.16.0-dev.2...v1.16.0-dev.3) (2026-12-27)\n\n### 🐛 Bug Fixes\n\n* **smartlauncher:** fix dual-wallpaper capture hook index (VerifyError) ([5557c30](https://github.com/NotknownnA/KnownnPatches/commit/5557c30ee90858cf3b9205293ce2378a93815f2d))",
+  "download_url": "https://github.com/NotknownnA/KnownnPatches/releases/download/v1.16.0-dev.3/patches-1.16.0-dev.3.mpp",
   "signature_download_url": "",
-  "version": "1.16.0-dev.2"
+  "version": "1.16.0-dev.3"
 }
