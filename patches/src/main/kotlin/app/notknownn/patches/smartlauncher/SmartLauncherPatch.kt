@@ -183,3 +183,68 @@ val smartLauncherPrivacyPatch = patch(
         // users can still read the Terms of Service and Privacy Policy in onboarding.
     }
 }
+
+// ============================================================
+// DUAL LIGHT / DARK WALLPAPER
+// ============================================================
+//
+// Target: Smart Launcher 6.6 build 031 (versionCode 660310) ONLY — KnownnPatches dev
+// pre-release. The logic lives in the extension DEX
+// (app.notknownn.extension.smartlauncher.DualWallpaper), merged via extendWith:
+//
+//   onApplied(Context, Bitmap, int)         saves the wallpaper the app is applying into the
+//                                           light/dark slot of the current uiMode
+//   onConfigurationChanged(Context, Config) re-applies the slot of the new mode on a night flip
+//   onProcessStart(Context)                 catches a flip that happened while the process was dead
+//   attachUi(Activity)                      adds the elevated orange/grey switch card in
+//                                           WallpaperSelectorActivity (80% of a 150px band,
+//                                           vertically centred below the status bar)
+//
+// The slots live in files/dual_wallpaper/{light,dark}.jpg and prefs/mod_dual_wallpaper.xml.
+// Verified against 6.6 build 031 with the manual mod (same hooks/indices); re-port the indices
+// if Smart Launcher changes the obfuscation map.
+@Suppress("unused")
+val smartLauncherDualWallpaperPatch = patch(
+    name = "Dual light/dark wallpaper",
+    description = "Adds a switch under Wallpaper: the wallpaper chosen in light or dark mode is saved for that mode and re-applied when the system theme flips.",
+    default = true
+) {
+    compatibleWith(COMPATIBILITY_SMART_LAUNCHER)
+
+    // Built by the extensions/extension module and merged before execute() runs.
+    extendWith("extensions/extension.mpe")
+
+    execute {
+        // ce0.invokeSuspend(Ljava/lang/Object;)Ljava/lang/Object;, index 41: insert before
+        //   invoke-static {v3}, Landroid/app/WallpaperManager;->getInstance(Landroid/content/Context;)Landroid/app/WallpaperManager;
+        // At this point v3 = Context (Lrnc;->a), v15 = Bitmap, v1 = Lmnc (which: 1 home,
+        // 2 lock, 3 both) and v4 is a free scratch register (overwritten right after by
+        // sget-object v4, Lmnc;->b).
+        WallpaperApplyCoroutineFingerprint.method.addInstructions(
+            41,
+            """
+                iget v4, v1, Lmnc;->a:I
+                invoke-static {v3, v15, v4}, Lapp/notknownn/extension/smartlauncher/DualWallpaper;->onApplied(Landroid/content/Context;Landroid/graphics/Bitmap;I)V
+            """
+        )
+
+        // App.onConfigurationChanged(Landroid/content/res/Configuration;)V, index 0.
+        AppConfigurationChangedFingerprint.method.addInstructions(
+            0,
+            "invoke-static {p0, p1}, Lapp/notknownn/extension/smartlauncher/DualWallpaper;->onConfigurationChanged(Landroid/content/Context;Landroid/content/res/Configuration;)V"
+        )
+
+        // App.onCreate()V, index 1 (right after `move-object/from16 v0, p0`): v0 holds the App
+        // (a Context). Using v0 avoids p0 = v19 (.locals 19) and the 4-bit invoke limit.
+        AppCreateFingerprint.method.addInstructions(
+            1,
+            "invoke-static {v0}, Lapp/notknownn/extension/smartlauncher/DualWallpaper;->onProcessStart(Landroid/content/Context;)V"
+        )
+
+        // WallpaperSelectorActivity.onResume()V, index 0.
+        WallpaperSelectorResumeFingerprint.method.addInstructions(
+            0,
+            "invoke-static {p0}, Lapp/notknownn/extension/smartlauncher/DualWallpaper;->attachUi(Landroid/app/Activity;)V"
+        )
+    }
+}

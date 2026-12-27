@@ -96,3 +96,34 @@ object ConsentGateFingerprint : Fingerprint(
     name = "invoke",
     parameters = emptyList(),
 )
+
+// ===== Dual light/dark wallpaper (6.6 build 031 only) =====
+
+// ce0.invokeSuspend(Ljava/lang/Object;)Ljava/lang/Object; - shared wallpaper-apply coroutine;
+// the capture hook goes right before WallpaperManager.getInstance / setBitmap.
+object WallpaperApplyCoroutineFingerprint : Fingerprint(
+    definingClass = "Lce0;",
+    name = "invokeSuspend",
+    parameters = listOf("Ljava/lang/Object;"),
+)
+
+// App.onConfigurationChanged(Configuration) - night-mode flip trigger.
+object AppConfigurationChangedFingerprint : Fingerprint(
+    definingClass = "Lginlemon/flower/App;",
+    name = "onConfigurationChanged",
+    parameters = listOf("Landroid/content/res/Configuration;"),
+)
+
+// App.onCreate() - cold-start mode reconciliation.
+object AppCreateFingerprint : Fingerprint(
+    definingClass = "Lginlemon/flower/App;",
+    name = "onCreate",
+    parameters = emptyList(),
+)
+
+// WallpaperSelectorActivity.onResume() - adds the dual-wallpaper switch card under "Wallpaper".
+object WallpaperSelectorResumeFingerprint : Fingerprint(
+    definingClass = "Lginlemon/flower/wallpaperPicker/WallpaperSelectorActivity;",
+    name = "onResume",
+    parameters = emptyList(),
+)
