@@ -1,3 +1,9 @@
+## [1.17.0-dev.1](https://github.com/NotknownnA/KnownnPatches/compare/v1.16.0...v1.17.0-dev.1) (2026-12-27)
+
+### ✨ New Features
+
+* **smartlauncher:** add opt-in 'No category bar by default' patch (6.6 build 031) ([f313fdd](https://github.com/NotknownnA/KnownnPatches/commit/f313fdd93d7fc34165cb3b786d70d7eb2fe62205))
+
 ## [1.16.0](https://github.com/NotknownnA/KnownnPatches/compare/v1.15.0...v1.16.0) (2026-12-27)
 
 ### ✨ New Features
