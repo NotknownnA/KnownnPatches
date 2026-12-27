@@ -255,3 +255,37 @@ val smartLauncherDualWallpaperPatch = patch(
         )
     }
 }
+
+// ============================================================
+// APP PAGE: NO CATEGORY BAR BY DEFAULT (OPT-IN)
+// ============================================================
+//
+// Opt-in (default = false): keeps Smart Launcher's auto app sorting from turning the category
+// bar on by itself. The "enableCategory" pref (Lj19->O) already defaults to false in code, but
+// the first-run auto-sorting flow flips it to true via cp3.I(Lke3;)V, whose EnableCategories
+// branch (ke3 ordinal 1) writes Boolean.TRUE. Swapping that argument to Boolean.FALSE leaves a
+// fresh install on the plain "All apps" app page, sorted "By name" (drawerOrder default 0) —
+// i.e. exactly the app page an install has after the category bar is switched off.
+//
+// The manual controls are untouched: the "Category bar" switch and the "Sorting" row in the
+// 3-dots/settings panel write the prefs directly, not through cp3.I, so they still work.
+@Suppress("unused")
+val smartLauncherNoCategoryBarPatch = patch(
+    name = "No category bar by default",
+    description = "Opt-in: stops auto app sorting from enabling the category bar on a fresh install, so the app page stays the plain 'All apps' list sorted by name. The manual Category bar and Sorting settings still work.",
+    default = false
+) {
+    compatibleWith(COMPATIBILITY_SMART_LAUNCHER)
+
+    execute {
+        // cp3.I(Lke3;)V, instruction index 87 (labels excluded): EnableCategories branch.
+        //   86: sget-object p0, Lj19;->O:Le19;                       // enableCategory pref
+        //   87: sget-object p1, Ljava/lang/Boolean;->TRUE:Ljava/lang/Boolean;   <- replaced
+        //   88: invoke-virtual {p0, p1}, Ltf6;->set(Ljava/lang/Object;)V
+        //   89: return-void
+        CategoryAutoEnableFingerprint.method.replaceInstruction(
+            87,
+            "sget-object p1, Ljava/lang/Boolean;->FALSE:Ljava/lang/Boolean;"
+        )
+    }
+}

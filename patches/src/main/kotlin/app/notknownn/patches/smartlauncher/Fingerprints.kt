@@ -127,3 +127,14 @@ object WallpaperSelectorResumeFingerprint : Fingerprint(
     name = "onResume",
     parameters = emptyList(),
 )
+
+// ===== App page: no category bar by default (opt-in) =====
+
+// cp3.I(Lke3;)V - handles the auto-app-sorting consent events. Its EnableCategories branch
+// (ke3 ordinal 1) writes the "enableCategory" pref (Lj19->O = Boolean.TRUE); the patch swaps
+// that argument to Boolean.FALSE so a fresh install keeps the plain "All apps" app page.
+object CategoryAutoEnableFingerprint : Fingerprint(
+    definingClass = "Lcp3;",
+    name = "I",
+    parameters = listOf("Lke3;"),
+)
