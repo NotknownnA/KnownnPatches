@@ -1,6 +1,6 @@
 # Patches
 
-> Generated from `patches-list.json` — **v1.16.0-dev.1** (`dev`) · **25 patches** across **7 apps** · back to [README](README.md)
+> Generated from `patches-list.json` — **v1.16.0-dev.2** (`dev`) · **26 patches** across **7 apps** · back to [README](README.md)
 
 ---
 
@@ -73,6 +73,7 @@
 |---|---|
 | **Disable signature check** | Spoofs the certificate SHA-1 helper output so the anti-tamper check accepts the re-signed build. |
 | **Disable telemetry** | Disables analytics and Crashlytics collection. |
+| **Dual light/dark wallpaper** | Adds a switch under Wallpaper: the wallpaper chosen in light or dark mode is saved for that mode and re-applied when the system theme flips. |
 | **Enable premium** | Unlocks premium features. |
 | **Hide promotions** | Removes promotion rows, rating/survey prompts and the tips area. |
 | **Remove privacy gate** | Removes the first-run privacy/terms gate (terms pre-accepted and Continue enabled) while keeping the terms text and checkbox visible in onboarding. |

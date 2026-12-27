@@ -1,3 +1,9 @@
+## [1.16.0-dev.2](https://github.com/NotknownnA/KnownnPatches/compare/v1.16.0-dev.1...v1.16.0-dev.2) (2026-12-27)
+
+### ✨ New Features
+
+* **smartlauncher:** add dual light/dark wallpaper mod for 6.6 build 031 ([551e076](https://github.com/NotknownnA/KnownnPatches/commit/551e0768757637fd2e2188f5b48db20636eab4a2))
+
 ## [1.16.0-dev.1](https://github.com/NotknownnA/KnownnPatches/compare/v1.15.0...v1.16.0-dev.1) (2026-12-27)
 
 ### ✨ New Features
