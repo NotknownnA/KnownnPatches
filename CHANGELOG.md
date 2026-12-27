@@ -1,3 +1,10 @@
+## [1.17.0](https://github.com/NotknownnA/KnownnPatches/compare/v1.16.0...v1.17.0) (2026-12-27)
+
+### ✨ New Features
+
+* release opt-in 'No category bar by default' patch for Smart Launcher 6.6 build 031 ([6081b3b](https://github.com/NotknownnA/KnownnPatches/commit/6081b3b74c552828a85b45a240aefdad535330af))
+* **smartlauncher:** add opt-in 'No category bar by default' patch (6.6 build 031) ([f313fdd](https://github.com/NotknownnA/KnownnPatches/commit/f313fdd93d7fc34165cb3b786d70d7eb2fe62205))
+
 ## [1.17.0-dev.1](https://github.com/NotknownnA/KnownnPatches/compare/v1.16.0...v1.17.0-dev.1) (2026-12-27)
 
 ### ✨ New Features
