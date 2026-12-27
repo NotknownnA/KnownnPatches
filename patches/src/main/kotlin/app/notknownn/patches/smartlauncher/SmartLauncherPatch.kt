@@ -215,13 +215,20 @@ val smartLauncherDualWallpaperPatch = patch(
     extendWith("extensions/extension.mpe")
 
     execute {
-        // ce0.invokeSuspend(Ljava/lang/Object;)Ljava/lang/Object;, index 41: insert before
+        // ce0.invokeSuspend(Ljava/lang/Object;)Ljava/lang/Object;, instruction index 36: insert
+        // right BEFORE
         //   invoke-static {v3}, Landroid/app/WallpaperManager;->getInstance(Landroid/content/Context;)Landroid/app/WallpaperManager;
-        // At this point v3 = Context (Lrnc;->a), v15 = Bitmap, v1 = Lmnc (which: 1 home,
-        // 2 lock, 3 both) and v4 is a free scratch register (overwritten right after by
-        // sget-object v4, Lmnc;->b).
+        // At this point v3 = Context (iget-object v3, v14, Lrnc;->a), v15 = Bitmap, v1 = Lmnc
+        // (which: 1 home, 2 lock, 3 both) and v4 is a free scratch register (dead; overwritten
+        // right after by sget-object v4, Lmnc;->b).
+        //
+        // NOTE: Morphe addInstructions indices count only real instructions (labels and
+        // .line/.local directives are excluded). Do NOT use the label-inclusive numbering some
+        // smali tools print: index 41 lands AFTER WallpaperManager.getInstance +
+        // move-result-object v3, where v3 is a WallpaperManager -> verifier rejects ce0
+        // (VerifyError) and no wallpaper ever applies.
         WallpaperApplyCoroutineFingerprint.method.addInstructions(
-            41,
+            36,
             """
                 iget v4, v1, Lmnc;->a:I
                 invoke-static {v3, v15, v4}, Lapp/notknownn/extension/smartlauncher/DualWallpaper;->onApplied(Landroid/content/Context;Landroid/graphics/Bitmap;I)V
