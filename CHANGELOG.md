@@ -1,3 +1,9 @@
+## [1.18.0-dev.1](https://github.com/NotknownnA/KnownnPatches/compare/v1.17.0...v1.18.0-dev.1) (2026-12-28)
+
+### ✨ New Features
+
+* **oktransport:** support 1.53 (versionCode 53) ([5c8d738](https://github.com/NotknownnA/KnownnPatches/commit/5c8d738479cdec753dfe2e2be1048835b20006ce))
+
 ## [1.17.0](https://github.com/NotknownnA/KnownnPatches/compare/v1.16.0...v1.17.0) (2026-12-27)
 
 ### ✨ New Features
