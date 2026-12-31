@@ -1,6 +1,6 @@
 # Patches
 
-> Generated from `patches-list.json` — **v1.19.0** (`main`) · **27 patches** across **7 apps** · back to [README](README.md)
+> Generated from `patches-list.json` — **v1.20.0-dev.2** (`dev`) · **27 patches** across **7 apps** · back to [README](README.md)
 
 ---
 
@@ -30,7 +30,7 @@
 
 ## Battery Guru (com.paget96.batteryguru)
 
-**Supported versions:** `2.5.1.5`
+**Supported versions:** `2.5.1.6`
 
 | Patch | Details |
 |---|---|
@@ -83,7 +83,7 @@
 
 ## YouCut (com.camerasideas.trimmer)
 
-**Supported versions:** `1.730.1226`
+**Supported versions:** `1.731.1227`
 
 | Patch | Details |
 |---|---|
