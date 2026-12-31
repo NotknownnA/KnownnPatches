@@ -1,3 +1,9 @@
+## [1.20.0-dev.2](https://github.com/NotknownnA/KnownnPatches/compare/v1.20.0-dev.1...v1.20.0-dev.2) (2026-12-31)
+
+### ✨ New Features
+
+* **youcut:** support 1.731.1227 ([317f91e](https://github.com/NotknownnA/KnownnPatches/commit/317f91e631ac8a44ebf3cc2c1b0ea7944a4ee1be))
+
 ## [1.20.0-dev.1](https://github.com/NotknownnA/KnownnPatches/compare/v1.19.0...v1.20.0-dev.1) (2026-12-31)
 
 ### ✨ New Features
