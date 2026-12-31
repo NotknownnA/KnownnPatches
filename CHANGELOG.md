@@ -1,3 +1,9 @@
+## [1.20.0-dev.1](https://github.com/NotknownnA/KnownnPatches/compare/v1.19.0...v1.20.0-dev.1) (2026-12-31)
+
+### ✨ New Features
+
+* **batteryguru:** support 2.5.1.6 (Play 751 + community 753) ([2691223](https://github.com/NotknownnA/KnownnPatches/commit/269122340bd2b21ecf37f595f5e1196b1778c2ba))
+
 ## [1.19.0](https://github.com/NotknownnA/KnownnPatches/compare/v1.18.0...v1.19.0) (2026-12-31)
 
 ### ✨ New Features
