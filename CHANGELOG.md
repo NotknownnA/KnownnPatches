@@ -1,3 +1,11 @@
+## [1.20.0](https://github.com/NotknownnA/KnownnPatches/compare/v1.19.0...v1.20.0) (2026-12-31)
+
+### ✨ New Features
+
+* **batteryguru:** support 2.5.1.6 (Play 751 + community 753) ([2691223](https://github.com/NotknownnA/KnownnPatches/commit/269122340bd2b21ecf37f595f5e1196b1778c2ba))
+* release Battery Guru 2.5.1.6 and YouCut 1.731.1227 support ([978eaae](https://github.com/NotknownnA/KnownnPatches/commit/978eaae73b86f2f78c568b50da2204e380ffb46f))
+* **youcut:** support 1.731.1227 ([317f91e](https://github.com/NotknownnA/KnownnPatches/commit/317f91e631ac8a44ebf3cc2c1b0ea7944a4ee1be))
+
 ## [1.20.0-dev.2](https://github.com/NotknownnA/KnownnPatches/compare/v1.20.0-dev.1...v1.20.0-dev.2) (2026-12-31)
 
 ### ✨ New Features
