@@ -1,6 +1,6 @@
 {
   "NOTE": "Do NOT manually edit this file. This file is automatically updated when semantic release (release.yml) runs. Manually editing this file can break your releases and break third party tools that use this file.",
-  "version": "1.18.0",
+  "version": "1.19.0-dev.1",
   "patches": [
     {
       "name": "Bypass PairIP protection",
@@ -262,7 +262,7 @@
           "formFactor": "MOBILE",
           "targets": [
             {
-              "version": "6.6 build 031",
+              "version": "6.6 build 034",
               "versionCodes": null,
               "isExperimental": false,
               "minSdk": null,
@@ -343,7 +343,7 @@
           "formFactor": "MOBILE",
           "targets": [
             {
-              "version": "6.6 build 031",
+              "version": "6.6 build 034",
               "versionCodes": null,
               "isExperimental": false,
               "minSdk": null,
@@ -383,7 +383,7 @@
     },
     {
       "name": "Dual light/dark wallpaper",
-      "description": "Adds a switch under Wallpaper: the wallpaper chosen in light or dark mode is saved for that mode and re-applied when the system theme flips.",
+      "description": "Adds a switch under Wallpaper: the wallpaper chosen in light or dark mode is saved for that mode and re-applied when the system theme flips. Includes a reload button to fetch the wallpaper list again.",
       "default": true,
       "category": null,
       "compatiblePackages": [
@@ -397,7 +397,7 @@
           "formFactor": "MOBILE",
           "targets": [
             {
-              "version": "6.6 build 031",
+              "version": "6.6 build 034",
               "versionCodes": null,
               "isExperimental": false,
               "minSdk": null,
@@ -546,7 +546,7 @@
           "formFactor": "MOBILE",
           "targets": [
             {
-              "version": "6.6 build 031",
+              "version": "6.6 build 034",
               "versionCodes": null,
               "isExperimental": false,
               "minSdk": null,
@@ -600,7 +600,7 @@
           "formFactor": "MOBILE",
           "targets": [
             {
-              "version": "6.6 build 031",
+              "version": "6.6 build 034",
               "versionCodes": null,
               "isExperimental": false,
               "minSdk": null,
@@ -661,7 +661,7 @@
           "formFactor": "MOBILE",
           "targets": [
             {
-              "version": "6.6 build 031",
+              "version": "6.6 build 034",
               "versionCodes": null,
               "isExperimental": false,
               "minSdk": null,
@@ -763,7 +763,7 @@
           "formFactor": "MOBILE",
           "targets": [
             {
-              "version": "6.6 build 031",
+              "version": "6.6 build 034",
               "versionCodes": null,
               "isExperimental": false,
               "minSdk": null,
