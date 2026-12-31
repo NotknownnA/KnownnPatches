@@ -1,3 +1,9 @@
+## [1.19.0-dev.1](https://github.com/NotknownnA/KnownnPatches/compare/v1.18.0...v1.19.0-dev.1) (2026-12-31)
+
+### ✨ New Features
+
+* **smartlauncher:** support 6.6 build 034 ([5046ff4](https://github.com/NotknownnA/KnownnPatches/commit/5046ff45a1d88d67621a0e5ca627a7ba6d007fcf))
+
 ## [1.18.0](https://github.com/NotknownnA/KnownnPatches/compare/v1.17.0...v1.18.0) (2026-12-28)
 
 ### ✨ New Features
