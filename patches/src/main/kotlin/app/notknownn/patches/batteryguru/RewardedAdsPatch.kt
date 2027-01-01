@@ -4,6 +4,7 @@ import app.morphe.patcher.extensions.InstructionExtensions.addInstructions
 import app.morphe.patcher.patch.PatchException
 import app.morphe.patcher.patch.patch
 import app.notknownn.patches.batteryguru.Constants.COMPATIBILITY_BATTERY_GURU
+import app.notknownn.patches.batteryguru.Constants.FROZEN_CATEGORY
 
 @Suppress("unused")
 val rewardedAdsPatch = patch(
@@ -11,6 +12,7 @@ val rewardedAdsPatch = patch(
     description = "Blocks user-initiated rewarded video ads (opt-in).",
     default = false
 ) {
+    category(FROZEN_CATEGORY)
     compatibleWith(COMPATIBILITY_BATTERY_GURU)
 
     execute {

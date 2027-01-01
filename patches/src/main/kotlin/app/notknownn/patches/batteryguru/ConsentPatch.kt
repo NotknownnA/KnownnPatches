@@ -4,6 +4,7 @@ import app.morphe.patcher.extensions.InstructionExtensions.addInstructions
 import app.morphe.patcher.patch.PatchException
 import app.morphe.patcher.patch.patch
 import app.notknownn.patches.batteryguru.Constants.COMPATIBILITY_BATTERY_GURU
+import app.notknownn.patches.batteryguru.Constants.FROZEN_CATEGORY
 import com.android.tools.smali.dexlib2.Opcode
 import com.android.tools.smali.dexlib2.iface.instruction.OneRegisterInstruction
 import com.android.tools.smali.dexlib2.iface.instruction.ReferenceInstruction
@@ -16,6 +17,7 @@ val consentPatch = patch(
     description = "Skips UMP consent gathering on startup.",
     default = true
 ) {
+    category(FROZEN_CATEGORY)
     compatibleWith(COMPATIBILITY_BATTERY_GURU)
 
     execute {
