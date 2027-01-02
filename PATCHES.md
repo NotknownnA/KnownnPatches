@@ -1,6 +1,6 @@
 # Patches
 
-> Generated from `patches-list.json` — **v1.20.0** (`main`) · **27 patches** across **7 apps** · back to [README](README.md)
+> Generated from `patches-list.json` — **v1.21.0-dev.2** (`dev`) · **28 patches** across **7 apps** · back to [README](README.md)
 
 ---
 
@@ -37,6 +37,7 @@
 | **Disable ads** | Disables banner and interstitial ads. |
 | **Disable rewarded ads** | Blocks user-initiated rewarded video ads (opt-in). |
 | **Enable premium** | Unlocks premium features. |
+| **Remove update checks** | Removes the app's update checks in both channel builds: the community in-app updater (no version lookup, no update prompt; the manual "Check for updates" button reports the app as up to date) and the Play build's Play Core in-app update response (no update availability, no update flow, no "downloaded an update" prompt). |
 | **Skip consent prompt** | Skips UMP consent gathering on startup. |
 
 ---

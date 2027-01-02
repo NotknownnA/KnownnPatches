@@ -76,3 +76,28 @@ object RewardedAdFingerprint : Fingerprint(
     ),
     strings = listOf("null-ad"),
 )
+
+// The in-app update version fetcher ()Ljava/lang/String; (2.5.1.6 community Lsy8;->d(), .locals 4):
+// it GETs the latest version string from paget96projects.com. The URL literal is unique to this
+// method, so the fingerprint pins it without the R8-renamed class or method name; the update result
+// is then computed by comparing that string against the hardcoded running version.
+// The Play build (vc 751) has no in-app updater (updates go through Play Core's in-app update flow),
+// so the URL is absent there and the patch treats a missing match as a no-op.
+object UpdateFetcherFingerprint : Fingerprint(
+    returnType = "Ljava/lang/String;",
+    parameters = emptyList(),
+    strings = listOf("https://paget96projects.com/api/apps/last_battery_guru_version"),
+)
+
+// The Play build's (vc 751) update path: Play Core's in-app update response handler
+// (2.5.1.6 Play 751: Ljya;->M(Landroid/os/Bundle;)V). It parses the Play Store
+// `requestUpdateInfo` bundle — "error.code", "version.code", "update.availability",
+// "install.status", ... — into an AppUpdateInfo and completes the update-info Task. The literals
+// belong to Play Core's parser and are unique to this method, so the fingerprint pins it without
+// the R8-renamed class or method name. The community build has no Play Core app-update client, so
+// nothing matches there.
+object PlayUpdateCallbackFingerprint : Fingerprint(
+    returnType = "V",
+    parameters = listOf("Landroid/os/Bundle;"),
+    strings = listOf("error.code", "version.code", "update.availability", "install.status"),
+)

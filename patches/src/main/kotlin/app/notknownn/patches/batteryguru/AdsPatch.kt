@@ -4,6 +4,7 @@ import app.morphe.patcher.extensions.InstructionExtensions.addInstructions
 import app.morphe.patcher.patch.PatchException
 import app.morphe.patcher.patch.patch
 import app.notknownn.patches.batteryguru.Constants.COMPATIBILITY_BATTERY_GURU
+import app.notknownn.patches.batteryguru.Constants.FROZEN_CATEGORY
 import com.android.tools.smali.dexlib2.iface.instruction.ReferenceInstruction
 import com.android.tools.smali.dexlib2.iface.reference.MethodReference
 
@@ -13,6 +14,7 @@ val adsPatch = patch(
     description = "Disables banner and interstitial ads.",
     default = true
 ) {
+    category(FROZEN_CATEGORY)
     compatibleWith(COMPATIBILITY_BATTERY_GURU)
 
     execute {

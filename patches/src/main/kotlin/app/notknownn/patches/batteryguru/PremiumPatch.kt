@@ -10,6 +10,7 @@ import app.morphe.patcher.patch.patch
 import app.morphe.patcher.patch.resourceXml
 import app.morphe.patcher.util.registersUsed
 import app.notknownn.patches.batteryguru.Constants.COMPATIBILITY_BATTERY_GURU
+import app.notknownn.patches.batteryguru.Constants.FROZEN_CATEGORY
 import com.android.tools.smali.dexlib2.Opcode
 import com.android.tools.smali.dexlib2.iface.instruction.FiveRegisterInstruction
 import com.android.tools.smali.dexlib2.iface.instruction.Instruction
@@ -27,6 +28,7 @@ val premiumPatch = patch(
     description = "Unlocks premium features.",
     default = true
 ) {
+    category(FROZEN_CATEGORY)
     compatibleWith(COMPATIBILITY_BATTERY_GURU)
 
     execute {
