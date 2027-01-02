@@ -10,8 +10,9 @@ import app.notknownn.patches.batteryguru.Constants.TARGET_VERSION
 @Suppress("unused")
 val updateCheckPatch = patch(
     name = "Remove update checks",
-    description = "Disables the in-app update check: no version lookup and no update prompt " +
-        "(the manual \"Check for updates\" button reports the app as up to date).",
+    description = "Disables the in-app update check in the community build: no version lookup and " +
+        "no update prompt (the manual \"Check for updates\" button reports the app as up to date). " +
+        "No-op on the Play build, which has no in-app updater.",
     default = true
 ) {
     category(FROZEN_CATEGORY)
@@ -19,7 +20,10 @@ val updateCheckPatch = patch(
 
     execute {
         val matches = UpdateFetcherFingerprint.matchAllOrNull()
-            ?: throw PatchException("Could not find the Battery Guru update version fetcher.")
+        // The Play build (vc 751) has no in-app updater: its updates go through Play Core's in-app
+        // update flow (Play Store requestUpdateInfo), so there is no fetcher to short-circuit and
+        // the patch is a no-op there. Only the community build (vc 753) holds the fetcher.
+        if (matches == null) return@execute
         if (matches.size != 1) {
             throw PatchException(
                 "Expected exactly one Battery Guru update version fetcher, found ${matches.size}."

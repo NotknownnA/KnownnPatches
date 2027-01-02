@@ -81,6 +81,8 @@ object RewardedAdFingerprint : Fingerprint(
 // it GETs the latest version string from paget96projects.com. The URL literal is unique to this
 // method, so the fingerprint pins it without the R8-renamed class or method name; the update result
 // is then computed by comparing that string against the hardcoded running version.
+// The Play build (vc 751) has no in-app updater (updates go through Play Core's in-app update flow),
+// so the URL is absent there and the patch treats a missing match as a no-op.
 object UpdateFetcherFingerprint : Fingerprint(
     returnType = "Ljava/lang/String;",
     parameters = emptyList(),
