@@ -1,3 +1,13 @@
+## [1.21.0-dev.1](https://github.com/NotknownnA/KnownnPatches/compare/v1.20.0...v1.21.0-dev.1) (2027-01-02)
+
+### ✨ New Features
+
+* **batteryguru:** freeze legacy 2.5.1.6 set (EOL) and add Remove update checks patch ([9f5d169](https://github.com/NotknownnA/KnownnPatches/commit/9f5d1690a03eaa60e0038b122a4c1fa3ea53bc14))
+
+### 🐛 Bug Fixes
+
+* **batteryguru:** make Remove update checks a no-op on the Play build (no in-app updater) ([899b7d4](https://github.com/NotknownnA/KnownnPatches/commit/899b7d4b1a9205c6cc98fe79de26916e9c3b5dec))
+
 ## [1.20.0](https://github.com/NotknownnA/KnownnPatches/compare/v1.19.0...v1.20.0) (2026-12-31)
 
 ### ✨ New Features

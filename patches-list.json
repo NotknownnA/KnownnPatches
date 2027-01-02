@@ -1,6 +1,6 @@
 {
   "NOTE": "Do NOT manually edit this file. This file is automatically updated when semantic release (release.yml) runs. Manually editing this file can break your releases and break third party tools that use this file.",
-  "version": "1.20.0",
+  "version": "1.21.0-dev.1",
   "patches": [
     {
       "name": "Bypass PairIP protection",
@@ -162,12 +162,12 @@
       "name": "Disable ads",
       "description": "Disables banner and interstitial ads.",
       "default": true,
-      "category": null,
+      "category": "Frozen (EOL) - 2.5.1.6 legacy",
       "compatiblePackages": [
         {
           "packageName": "com.paget96.batteryguru",
           "name": "Battery Guru",
-          "description": null,
+          "description": "Frozen (EOL): patches cover the legacy 2.5.1.6 design only. 2.5.1.7+ (new redesign) is not supported unless support resumes.",
           "apkFileType": "APKS",
           "appIconColor": "#00C853",
           "signatures": null,
@@ -178,7 +178,7 @@
               "versionCodes": null,
               "isExperimental": false,
               "minSdk": 32,
-              "description": null
+              "description": "Frozen legacy build (EOL): no newer versions unless support resumes"
             }
           ]
         }
@@ -223,12 +223,12 @@
       "name": "Disable rewarded ads",
       "description": "Blocks user-initiated rewarded video ads (opt-in).",
       "default": false,
-      "category": null,
+      "category": "Frozen (EOL) - 2.5.1.6 legacy",
       "compatiblePackages": [
         {
           "packageName": "com.paget96.batteryguru",
           "name": "Battery Guru",
-          "description": null,
+          "description": "Frozen (EOL): patches cover the legacy 2.5.1.6 design only. 2.5.1.7+ (new redesign) is not supported unless support resumes.",
           "apkFileType": "APKS",
           "appIconColor": "#00C853",
           "signatures": null,
@@ -239,7 +239,7 @@
               "versionCodes": null,
               "isExperimental": false,
               "minSdk": 32,
-              "description": null
+              "description": "Frozen legacy build (EOL): no newer versions unless support resumes"
             }
           ]
         }
@@ -480,12 +480,12 @@
       "name": "Enable premium",
       "description": "Unlocks premium features.",
       "default": true,
-      "category": null,
+      "category": "Frozen (EOL) - 2.5.1.6 legacy",
       "compatiblePackages": [
         {
           "packageName": "com.paget96.batteryguru",
           "name": "Battery Guru",
-          "description": null,
+          "description": "Frozen (EOL): patches cover the legacy 2.5.1.6 design only. 2.5.1.7+ (new redesign) is not supported unless support resumes.",
           "apkFileType": "APKS",
           "appIconColor": "#00C853",
           "signatures": null,
@@ -496,7 +496,7 @@
               "versionCodes": null,
               "isExperimental": false,
               "minSdk": 32,
-              "description": null
+              "description": "Frozen legacy build (EOL): no newer versions unless support resumes"
             }
           ]
         }
@@ -775,15 +775,15 @@
       "options": []
     },
     {
-      "name": "Skip consent prompt",
-      "description": "Skips UMP consent gathering on startup.",
+      "name": "Remove update checks",
+      "description": "Disables the in-app update check in the community build: no version lookup and no update prompt (the manual \"Check for updates\" button reports the app as up to date). No-op on the Play build, which has no in-app updater.",
       "default": true,
-      "category": null,
+      "category": "Frozen (EOL) - 2.5.1.6 legacy",
       "compatiblePackages": [
         {
           "packageName": "com.paget96.batteryguru",
           "name": "Battery Guru",
-          "description": null,
+          "description": "Frozen (EOL): patches cover the legacy 2.5.1.6 design only. 2.5.1.7+ (new redesign) is not supported unless support resumes.",
           "apkFileType": "APKS",
           "appIconColor": "#00C853",
           "signatures": null,
@@ -794,7 +794,34 @@
               "versionCodes": null,
               "isExperimental": false,
               "minSdk": 32,
-              "description": null
+              "description": "Frozen legacy build (EOL): no newer versions unless support resumes"
+            }
+          ]
+        }
+      ],
+      "options": []
+    },
+    {
+      "name": "Skip consent prompt",
+      "description": "Skips UMP consent gathering on startup.",
+      "default": true,
+      "category": "Frozen (EOL) - 2.5.1.6 legacy",
+      "compatiblePackages": [
+        {
+          "packageName": "com.paget96.batteryguru",
+          "name": "Battery Guru",
+          "description": "Frozen (EOL): patches cover the legacy 2.5.1.6 design only. 2.5.1.7+ (new redesign) is not supported unless support resumes.",
+          "apkFileType": "APKS",
+          "appIconColor": "#00C853",
+          "signatures": null,
+          "formFactor": "MOBILE",
+          "targets": [
+            {
+              "version": "2.5.1.6",
+              "versionCodes": null,
+              "isExperimental": false,
+              "minSdk": 32,
+              "description": "Frozen legacy build (EOL): no newer versions unless support resumes"
             }
           ]
         }
