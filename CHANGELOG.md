@@ -1,3 +1,9 @@
+## [1.21.0-dev.2](https://github.com/NotknownnA/KnownnPatches/compare/v1.21.0-dev.1...v1.21.0-dev.2) (2027-01-02)
+
+### ✨ New Features
+
+* **batteryguru:** remove Play build update checks too (drop Play Core update-info response) ([b5627e8](https://github.com/NotknownnA/KnownnPatches/commit/b5627e8c5b4cc11f699903d97de742945cce2833))
+
 ## [1.21.0-dev.1](https://github.com/NotknownnA/KnownnPatches/compare/v1.20.0...v1.21.0-dev.1) (2027-01-02)
 
 ### ✨ New Features

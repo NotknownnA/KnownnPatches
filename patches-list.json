@@ -1,6 +1,6 @@
 {
   "NOTE": "Do NOT manually edit this file. This file is automatically updated when semantic release (release.yml) runs. Manually editing this file can break your releases and break third party tools that use this file.",
-  "version": "1.21.0-dev.1",
+  "version": "1.21.0-dev.2",
   "patches": [
     {
       "name": "Bypass PairIP protection",
@@ -776,7 +776,7 @@
     },
     {
       "name": "Remove update checks",
-      "description": "Disables the in-app update check in the community build: no version lookup and no update prompt (the manual \"Check for updates\" button reports the app as up to date). No-op on the Play build, which has no in-app updater.",
+      "description": "Removes the app's update checks in both channel builds: the community in-app updater (no version lookup, no update prompt; the manual \"Check for updates\" button reports the app as up to date) and the Play build's Play Core in-app update response (no update availability, no update flow, no \"downloaded an update\" prompt).",
       "default": true,
       "category": "Frozen (EOL) - 2.5.1.6 legacy",
       "compatiblePackages": [
