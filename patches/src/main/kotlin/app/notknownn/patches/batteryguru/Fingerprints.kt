@@ -88,3 +88,16 @@ object UpdateFetcherFingerprint : Fingerprint(
     parameters = emptyList(),
     strings = listOf("https://paget96projects.com/api/apps/last_battery_guru_version"),
 )
+
+// The Play build's (vc 751) update path: Play Core's in-app update response handler
+// (2.5.1.6 Play 751: Ljya;->M(Landroid/os/Bundle;)V). It parses the Play Store
+// `requestUpdateInfo` bundle — "error.code", "version.code", "update.availability",
+// "install.status", ... — into an AppUpdateInfo and completes the update-info Task. The literals
+// belong to Play Core's parser and are unique to this method, so the fingerprint pins it without
+// the R8-renamed class or method name. The community build has no Play Core app-update client, so
+// nothing matches there.
+object PlayUpdateCallbackFingerprint : Fingerprint(
+    returnType = "V",
+    parameters = listOf("Landroid/os/Bundle;"),
+    strings = listOf("error.code", "version.code", "update.availability", "install.status"),
+)
